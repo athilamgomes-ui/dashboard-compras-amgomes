@@ -243,6 +243,17 @@
   },
   {
    "loja": "L1",
+   "nf": "48563",
+   "forn": "FOCO DISTRIBUICAO E LOGISTICA LTDA",
+   "qt": 32,
+   "data": "2026-11-27",
+   "marcas": {
+    "Loreal": 32
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L1",
    "nf": "106553",
    "forn": "EL BEAUTY COSMETICOS COMERCIO IMPO",
    "qt": 493,
@@ -437,6 +448,17 @@
    "data": "2026-11-26",
    "marcas": {
     "Itallian": 704
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L5",
+   "nf": "227628",
+   "forn": "LOGIKA DISTRIBUIDORA DE COSMETICOS",
+   "qt": 960,
+   "data": "2026-11-27",
+   "marcas": {
+    "Beauty Color": 960
    },
    "sem_un": 0
   },
