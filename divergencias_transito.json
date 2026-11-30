@@ -264,39 +264,6 @@
    "sem_un": 0
   },
   {
-   "loja": "L3",
-   "nf": "40541",
-   "forn": "IMBECOR Produtos de Beleza Ltda.",
-   "qt": 496,
-   "data": "2026-10-27",
-   "marcas": {
-    "Kiss": 496
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L3",
-   "nf": "112041",
-   "forn": "R C DISTRIBUICAO E COMERCIO LTDA",
-   "qt": 17,
-   "data": "2026-10-13",
-   "marcas": {
-    "Lizze": 17
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L3",
-   "nf": "148190",
-   "forn": "BECOREL BELEZA COMERCIO DE COSMETI",
-   "qt": 746,
-   "data": "2026-11-04",
-   "marcas": {
-    "Igora": 746
-   },
-   "sem_un": 0
-  },
-  {
    "loja": "L4",
    "nf": "23576",
    "forn": "CHROMA COSMETICOS LTDA",
@@ -415,6 +382,29 @@
    "data": "2026-11-16",
    "marcas": {
     "Repos": 510
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L5",
+   "nf": "45656",
+   "forn": "IMBECOR Produtos de Beleza Ltda.",
+   "qt": 330,
+   "data": "2026-11-29",
+   "marcas": {
+    "Kiss": 324,
+    "Bruna Tavares": 6
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L5",
+   "nf": "45688",
+   "forn": "IMBECOR Produtos de Beleza Ltda.",
+   "qt": 468,
+   "data": "2026-11-29",
+   "marcas": {
+    "Kiss": 468
    },
    "sem_un": 0
   },
