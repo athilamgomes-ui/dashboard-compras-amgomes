@@ -119,6 +119,15 @@
   },
   {
    "loja": "L5",
+   "nf": "328",
+   "forn": "PELO E PELE DISTRIBUIDORA ATACADIS",
+   "qt": 312,
+   "data": "2026-11-30",
+   "marcas": {},
+   "sem_un": 312
+  },
+  {
+   "loja": "L5",
    "nf": "168773",
    "forn": "LABOTRAT DISTRIBUIDORA DE PRODUTOS",
    "qt": 756,
@@ -220,17 +229,6 @@
   },
   {
    "loja": "L1",
-   "nf": "197",
-   "forn": "DISTRIBUIDORA DE COSMETICOS TIBIA ",
-   "qt": 36,
-   "data": "2026-11-13",
-   "marcas": {
-    "Wella": 36
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L1",
    "nf": "41602",
    "forn": "IMBECOR Produtos de Beleza Ltda.",
    "qt": 318,
@@ -260,6 +258,18 @@
    "data": "2026-10-23",
    "marcas": {
     "Felps": 493
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L3",
+   "nf": "31578",
+   "forn": "APICE COSMETICS SA",
+   "qt": 532,
+   "data": "2026-11-30",
+   "marcas": {
+    "Apice": 508,
+    "Mirra": 24
    },
    "sem_un": 0
   },
@@ -332,17 +342,6 @@
   },
   {
    "loja": "L5",
-   "nf": "55",
-   "forn": "PALLOMA BROQUINI PINTO",
-   "qt": 381,
-   "data": "2026-11-05",
-   "marcas": {
-    "Natum": 381
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
    "nf": "56",
    "forn": "PALLOMA BROQUINI PINTO",
    "qt": 282,
@@ -387,6 +386,18 @@
   },
   {
    "loja": "L5",
+   "nf": "31576",
+   "forn": "APICE COSMETICS SA",
+   "qt": 728,
+   "data": "2026-11-30",
+   "marcas": {
+    "Apice": 688,
+    "Mirra": 40
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L5",
    "nf": "45656",
    "forn": "IMBECOR Produtos de Beleza Ltda.",
    "qt": 330,
@@ -405,6 +416,17 @@
    "data": "2026-11-29",
    "marcas": {
     "Kiss": 468
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L5",
+   "nf": "48865",
+   "forn": "FOCO DISTRIBUICAO E LOGISTICA LTDA",
+   "qt": 46,
+   "data": "2026-11-30",
+   "marcas": {
+    "Loreal": 46
    },
    "sem_un": 0
   },
