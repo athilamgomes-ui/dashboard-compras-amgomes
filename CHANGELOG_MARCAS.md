@@ -535,3 +535,8 @@ mapeamento. Após mapear: 15/15 preços associados.
 - **EAP COMERCIO, DISTRIBUICAO, IMP. E EXP. DE COSMETICOS LTDA** (CNPJ 25086167000148) → **AMMO Beauty**, código ERP **855**.
 - Motivo: NFs 39341 (L1), 39338 (L4) e 38799 (L5) entraram como *marca não mapeada* no dashboard de precificação; Athila informou.
 - Alterações: `marca_ids.json` (AMMO Beauty=[855]) + `fornecedor_marcas.json` `por_cnpj`.
+
+## 2026-12-03 — Distribuidora Litoral (rótulo, sem código ERP)
+- **DISTRIBUIDORA LITORAL COSMETICOS LTDA** (CNPJ 40879591000133) → rótulo **"Distribuidora Litoral"** (o próprio nome do fornecedor como marca).
+- Decisão do Athila ("pode deixar o nome da distribuidora"): só tira o badge de *marca não mapeada*; **NÃO** tem código no ERP, então o dashboard mostra só o preço SUGERIDO (sem "preço atual"). NFs 17829 (L3) + 17822 (L4) + 18164 (L5).
+- Alteração: `fornecedor_marcas.json` `por_cnpj` apenas. NÃO entra em `marca_ids.json`.
