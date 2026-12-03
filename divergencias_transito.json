@@ -193,12 +193,56 @@
  "fora_curva": [
   {
    "loja": "L1",
+   "nf": "22511",
+   "forn": "BRK LABORATORIOS LTDA",
+   "qt": 258,
+   "data": "2026-12-01",
+   "marcas": {
+    "Bellkit": 258
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L1",
    "nf": "39397",
    "forn": "EAP COMERCIO, DISTRIBUICAO, IMP. E",
    "qt": 526,
    "data": "2026-11-10",
    "marcas": {
     "AMMO Beauty": 526
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L3",
+   "nf": "22513",
+   "forn": "BRK LABORATORIOS LTDA",
+   "qt": 258,
+   "data": "2026-12-01",
+   "marcas": {
+    "Bellkit": 258
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L4",
+   "nf": "22512",
+   "forn": "BRK LABORATORIOS LTDA",
+   "qt": 258,
+   "data": "2026-12-01",
+   "marcas": {
+    "Bellkit": 258
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L5",
+   "nf": "22514",
+   "forn": "BRK LABORATORIOS LTDA",
+   "qt": 258,
+   "data": "2026-12-01",
+   "marcas": {
+    "Bellkit": 258
    },
    "sem_un": 0
   },
@@ -216,17 +260,6 @@
  ],
  "curva_nao_refletida": [],
  "ok": [
-  {
-   "loja": "L1",
-   "nf": "53",
-   "forn": "PALLOMA BROQUINI PINTO",
-   "qt": 1343,
-   "data": "2026-11-05",
-   "marcas": {
-    "Natum": 1343
-   },
-   "sem_un": 0
-  },
   {
    "loja": "L1",
    "nf": "41602",
@@ -309,17 +342,6 @@
   },
   {
    "loja": "L4",
-   "nf": "224269",
-   "forn": "LOGIKA DISTRIBUIDORA DE COSMETICOS",
-   "qt": 1434,
-   "data": "2026-10-23",
-   "marcas": {
-    "Beauty Color": 1434
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L4",
    "nf": "226190",
    "forn": "LOGIKA DISTRIBUIDORA DE COSMETICOS",
    "qt": 1200,
@@ -337,17 +359,6 @@
    "data": "2026-11-10",
    "marcas": {
     "Impala": 2628
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
-   "nf": "56",
-   "forn": "PALLOMA BROQUINI PINTO",
-   "qt": 282,
-   "data": "2026-11-05",
-   "marcas": {
-    "Hair Extrattus": 282
    },
    "sem_un": 0
   },
