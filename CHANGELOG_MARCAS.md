@@ -540,3 +540,8 @@ mapeamento. Após mapear: 15/15 preços associados.
 - **DISTRIBUIDORA LITORAL COSMETICOS LTDA** (CNPJ 40879591000133) → rótulo **"Distribuidora Litoral"** (o próprio nome do fornecedor como marca).
 - Decisão do Athila ("pode deixar o nome da distribuidora"): só tira o badge de *marca não mapeada*; **NÃO** tem código no ERP, então o dashboard mostra só o preço SUGERIDO (sem "preço atual"). NFs 17829 (L3) + 17822 (L4) + 18164 (L5).
 - Alteração: `fornecedor_marcas.json` `por_cnpj` apenas. NÃO entra em `marca_ids.json`.
+
+## 2026-12-03b — Lucky Girl (rótulo, sem código ERP)
+- **LUCKY GIRL IMPORTACAO E EXPORTACAO DE BOLSAS EIRELI** (CNPJ 31820894000190) → rótulo **"Lucky Girl"** (o próprio nome do fornecedor como marca).
+- Decisão do Athila ("deixa o nome"): só tira o badge de *marca não mapeada*; **NÃO** tem código no ERP, então o dashboard mostra só o preço SUGERIDO. NF 5349 (L4).
+- Alteração: `fornecedor_marcas.json` `por_cnpj` apenas. NÃO entra em `marca_ids.json`.
