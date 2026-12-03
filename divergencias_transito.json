@@ -375,28 +375,6 @@
   },
   {
    "loja": "L5",
-   "nf": "15711",
-   "forn": "GARDO COSMETICOS LTDA",
-   "qt": 144,
-   "data": "2026-11-17",
-   "marcas": {
-    "La Bening": 144
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
-   "nf": "18164",
-   "forn": "DISTRIBUIDORA LITORAL COSMETICOS L",
-   "qt": 510,
-   "data": "2026-11-16",
-   "marcas": {
-    "Repos": 510
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
    "nf": "31576",
    "forn": "APICE COSMETICS SA",
    "qt": 728,
