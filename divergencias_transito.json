@@ -284,17 +284,6 @@
    "sem_un": 0
   },
   {
-   "loja": "L1",
-   "nf": "106553",
-   "forn": "EL BEAUTY COSMETICOS COMERCIO IMPO",
-   "qt": 493,
-   "data": "2026-10-23",
-   "marcas": {
-    "Felps": 493
-   },
-   "sem_un": 0
-  },
-  {
    "loja": "L3",
    "nf": "31578",
    "forn": "APICE COSMETICS SA",
@@ -348,17 +337,6 @@
    "data": "2026-11-12",
    "marcas": {
     "Beauty Color": 1200
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L4",
-   "nf": "796537",
-   "forn": "MUNDIAL DISTRIBUIDORA DE PRODUTOS ",
-   "qt": 2628,
-   "data": "2026-11-10",
-   "marcas": {
-    "Impala": 2628
    },
    "sem_un": 0
   },
