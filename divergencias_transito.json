@@ -37,15 +37,6 @@
    "sem_un": 2
   },
   {
-   "loja": "L1",
-   "nf": "168802",
-   "forn": "LABOTRAT DISTRIBUIDORA DE PRODUTOS",
-   "qt": 504,
-   "data": "2026-11-13",
-   "marcas": {},
-   "sem_un": 504
-  },
-  {
    "loja": "L3",
    "nf": "101",
    "forn": "L F TRINDADE SERVICOS DE REFRIGERA",
@@ -212,17 +203,6 @@
    "sem_un": 0
   },
   {
-   "loja": "L1",
-   "nf": "39397",
-   "forn": "EAP COMERCIO, DISTRIBUICAO, IMP. E",
-   "qt": 526,
-   "data": "2026-11-10",
-   "marcas": {
-    "AMMO Beauty": 526
-   },
-   "sem_un": 0
-  },
-  {
    "loja": "L3",
    "nf": "22513",
    "forn": "BRK LABORATORIOS LTDA",
@@ -371,6 +351,17 @@
     "Mirra": 40
    },
    "sem_un": 0
+  },
+  {
+   "loja": "L5",
+   "nf": "35921",
+   "forn": "EMUNAH COMERCIO DE COSMETICOS E SA",
+   "qt": 60,
+   "data": "2026-12-07",
+   "marcas": {
+    "Kiss": 2
+   },
+   "sem_un": 58
   },
   {
    "loja": "L5",
