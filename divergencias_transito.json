@@ -234,17 +234,6 @@
     "Bellkit": 258
    },
    "sem_un": 0
-  },
-  {
-   "loja": "L5",
-   "nf": "39398",
-   "forn": "EAP COMERCIO, DISTRIBUICAO, IMP. E",
-   "qt": 738,
-   "data": "2026-11-10",
-   "marcas": {
-    "AMMO Beauty": 738
-   },
-   "sem_un": 0
   }
  ],
  "curva_nao_refletida": [],
@@ -438,28 +427,6 @@
    "data": "2026-11-27",
    "marcas": {
     "Beauty Color": 960
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
-   "nf": "711154",
-   "forn": "FLORENCE INDUSTRIAL E COMERCIAL LT",
-   "qt": 269,
-   "data": "2026-11-12",
-   "marcas": {
-    "Marco Boni": 269
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
-   "nf": "711155",
-   "forn": "FLORENCE INDUSTRIAL E COMERCIAL LT",
-   "qt": 138,
-   "data": "2026-11-12",
-   "marcas": {
-    "Marco Boni": 138
    },
    "sem_un": 0
   },
