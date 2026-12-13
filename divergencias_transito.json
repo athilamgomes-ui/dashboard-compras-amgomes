@@ -390,6 +390,17 @@
   },
   {
    "loja": "L5",
+   "nf": "56620",
+   "forn": "QUMORY DISTRIBUIDORA DE COSMETICOS",
+   "qt": 570,
+   "data": "2026-12-11",
+   "marcas": {
+    "Yama": 570
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L5",
    "nf": "115628",
    "forn": "EL BEAUTY COSMETICOS COMERCIO IMPO",
    "qt": 436,
