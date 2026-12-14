@@ -119,15 +119,6 @@
   },
   {
    "loja": "L5",
-   "nf": "168773",
-   "forn": "LABOTRAT DISTRIBUIDORA DE PRODUTOS",
-   "qt": 756,
-   "data": "2026-11-13",
-   "marcas": {},
-   "sem_un": 756
-  },
-  {
-   "loja": "L5",
    "nf": "203897",
    "forn": "EXECUTIVA DISTRIBUIDORA LTDA",
    "qt": 276,
@@ -265,6 +256,17 @@
    "sem_un": 0
   },
   {
+   "loja": "L3",
+   "nf": "56738",
+   "forn": "QUMORY DISTRIBUIDORA DE COSMETICOS",
+   "qt": 543,
+   "data": "2026-12-14",
+   "marcas": {
+    "Yama": 543
+   },
+   "sem_un": 0
+  },
+  {
    "loja": "L4",
    "nf": "273",
    "forn": "DISTRIBUIDORA DE COSMETICOS TIBIA ",
@@ -311,12 +313,12 @@
   },
   {
    "loja": "L4",
-   "nf": "226190",
-   "forn": "LOGIKA DISTRIBUIDORA DE COSMETICOS",
-   "qt": 1200,
-   "data": "2026-11-12",
+   "nf": "56740",
+   "forn": "QUMORY DISTRIBUIDORA DE COSMETICOS",
+   "qt": 612,
+   "data": "2026-12-14",
    "marcas": {
-    "Beauty Color": 1200
+    "Yama": 612
    },
    "sem_un": 0
   },
