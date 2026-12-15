@@ -554,3 +554,8 @@ mapeamento. Após mapear: 15/15 preços associados.
 ## 2026-12-15 — Vizella e Medicube cadastradas (marca_ids)
 - `marca_ids.json`: `Vizella` → [1100], `Medicube` → [921] (códigos de marca do ERP, informados pelo Athila).
 - Ambas distribuídas pelo FOCO Distribuição (já no `+` multi-marca). Agora puxam preço atual no relatório de preços do ERP.
+
+## 2026-12-15 — correção grafia Vizzela
+- Grafia correta é **Vizzela** (2 Z) = código 1100, que já existia no marca_ids. Removida a duplicata "Vizella" que eu havia criado.
+- `fornecedor_marcas.json` FOCO: `Loreal+Itallian+Vizzela+Medicube`.
+- Medicube = 921 (confirmado pelo Athila). Observação: cache antigo de marcas trazia 921="DERMA CHEM" — a confirmar na lista fresca do ERP se foi renomeado.
