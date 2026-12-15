@@ -1,5 +1,5 @@
 {
-  "_gerado_em": "2026-12-03",
+  "_gerado_em": "2026-12-15",
   "_descricao": "Lançamentos identificados na web para marcas curva S. Top 3 por marca, foco em produtos virais/sucesso de 2025-2026. Arquivo EDITÁVEL manualmente — adicionar/remover lançamentos conforme aparecerem. Atualizado periodicamente por agente de pesquisa.",
   "_qtd_sugerida_por_loja": 12,
   "_obs_beauty_fair": "Rodada de 15/09/2026 = primeira depois da Beauty Fair 2026 (05-08/09, Expo Center Norte/SP). Renderam lançamento DATADO: Widi Care (PhytoBerry Ultra Hidratante + óleos SALVA, ambos já à venda na loja oficial), Truss (ampliação da Nutri Infusion com Lipidic Hair Mask e Night Spa; Frizz Zero relançado) e Santa Clara (primeiro achado em 5 rodadas: mini escova, pincel de cerdas duplas e necessaires). Marco Boni NÃO trouxe lançamento datado à feira — as escovas Disney citadas em cobertura de feira são de 2024. Itallian, CBB, Nátum, Hair Extrattus, Beauty Color, ProBelle e Yamá não apareceram em nenhuma cobertura da feira.",
@@ -23,12 +23,12 @@
         "obs": "NOVO — linha SALVA lançada na Beauty Fair 2026: 3 óleos de 70ml a R$ 32,90 cada, por necessidade do fio e não por curvatura — Frizz e Brilho (camélia, marula, pantenol), Porosidade e Nutrição (pequi, jojoba, macadâmia) e Danos e Recuperação (romã, amla, girassol). Todos com proteção térmica e filtro UV. Ticket baixo e embalagem compacta: item de impulso no balcão, serve para todo tipo de cabelo."
       },
       {
-        "nome": "Creme de Pentear Phytomanga Definidor de Cachos",
-        "categoria": "creme de pentear",
-        "descoberto_em": "2026-07-15",
+        "nome": "Juba Tranças",
+        "categoria": "linha para tranças (shampoo/espuma/bruma/sérum/gel)",
+        "descoberto_em": "2026-12-15",
         "fonte": "site_oficial",
-        "url": "https://lojawidicare.com.br/",
-        "obs": "Trio 2026 de cremes por curvatura (500g, R$ 63,90 cada): Memorizador de Ondas (2A-2C), Definidor de Cachos (3A-3C), Texturizador de Crespos (4A-4C), em pote com tampa. Segue com selo NOVO na loja oficial em 15/09/2026. REMOVIDOS nesta rodada para abrir espaço aos lançamentos da feira: Bond Gloss Repair (linha de set/2025, a mais antiga da lista) e Mousse PhytoManga Curvaturas (ainda NOVO na loja a R$ 66,90, mas é item único e o trio de cremes cobre a mesma cliente). Em observação: Juba Tranças, apresentada na feira sem itens nem preço divulgados."
+        "url": "https://lojawidicare.com.br/lancamentos-widi-care",
+        "obs": "NOVO — linha apresentada na Beauty Fair 2026 sem itens nem preço, agora à venda com selo NOVO na página oficial de lançamentos (15/12/2026): Shampoo Fluido Fortalecedor 200ml (R$ 35,90), Espuma Fixadora 200ml (R$ 44,90), Bruma Perfumada Hidratante 120ml (R$ 44,90), Sérum Fortalecedor Calmante 120ml (R$ 39,90) e Gel Modelador de Alta Fixação 75g (R$ 28,90). Entrou no lugar dos cremes de pentear PhytoManga por curvatura, que perderam o selo NOVO na loja oficial."
       }
     ],
     "Itallian": [
@@ -152,7 +152,7 @@
         "descoberto_em": "2026-07-15",
         "fonte": "site_oficial",
         "url": "https://natumcosmeticos.commercesuite.com.br/lancamentos",
-        "obs": "Segue sendo o ÚNICO item na página oficial de LANÇAMENTOS da loja Nátum (R$ 95,90) em 15/09/2026. Extensão da linha LumiSpa; a variante LumiSpa Seduction aparece em 'Novidades', sem data confirmada."
+        "obs": "Segue à venda na loja oficial Nátum (R$ 95,90) em 15/12/2026, mas não apareceu mais na página de LANÇAMENTOS, hoje ocupada pela linha Perfect Curls. Candidato a sair na próxima rodada. Extensão da linha LumiSpa."
       }
     ],
     "Hair Extrattus": [
@@ -197,8 +197,8 @@
         "categoria": "linha capilar (anti ressecamento/crescimento/volume)",
         "descoberto_em": "2026-08-01",
         "fonte": "site_oficial",
-        "url": "https://probelle.com.br/",
-        "obs": "Linha reconfirmada na seção 'Confira os nossos lançamentos' da home oficial em 15/09/2026, com 3 variantes — Lumino Max Anti Ressecamento, Mais Crescimento e Mais Volume. Segmentação por necessidade facilita a venda casada no balcão."
+        "url": "https://loja.probelle.com.br/home-care/lumino-max",
+        "obs": "Em 15/12/2026 já não está na seção de lançamentos da home oficial, mas segue à venda na loja da marca: Leave-in 250ml (R$ 35,43), Soro Corretor 100ml (R$ 56,00) e Máscara 400ml (R$ 55,00); o kit da linha completa está esgotado. Candidato a sair na próxima rodada."
       },
       {
         "nome": "Acidificante Capilar SOS",
@@ -247,5 +247,6 @@
   "_obs_rodada_2026_10_01": "Rodada de 01/10/2026: nenhum lançamento NOVO datado em nenhuma das 11 marcas desde 15/09. Reconfirmados nas páginas oficiais: Widi Care (PhytoBerry e óleos Salva seguem com selo NOVO na home), Nátum (LumiSpa Romantic segue único item em Lançamentos), ProBelle (Lumino Max, SOS e Force Ultra seguem na vitrine) e Beauty Color (E.lixir Milagre Anti-Danos segue o único lançamento datado; post mais recente da home é de 18/09/2026). Hair Extrattus: site oficial bloqueou a leitura (HTTP 402) — itens mantidos da rodada anterior, sem reconfirmação. Avaliados e NÃO incluídos: Itallian 'Morenas Iluminadas' (tons Itallian Color Premium 6.74/7.37/8.75, sem data de lançamento encontrada); Truss Reconstructive Oil e relançamento Uso Obrigatório (ago/2024); Widi Care Jubinha (2023); eventos da Yamá de 7-8/09 referem-se ao rebranding de 2025, já coberto. Santa Clara: escovas novas (Pompadour), Raízes e Santa Clarinha seguem em pré-lançamento, sem chegada ao varejo confirmada.",
   "_obs_rodada_2026_11_15": "Rodada de 15/11/2026: buscas nas 11 marcas não trouxeram nenhum lançamento NOVO datado desde 01/10. Listas mantidas sem alteração (sem reconfirmação nas páginas oficiais nesta rodada). Widi Care: só PhytoBerry/Jubinha/programa WidiLovers Creators nas buscas. Truss: apenas campanhas/manifesto/novo diretor criativo (jul/2026), sem linha nova. Santa Clara: escovas seco/molhado, Raízes e Santa Clarinha seguem em pré-lançamento, sem data de chegada ao varejo. Marco Boni: só entrevista de jun/2026 (45 anos) prometendo novidades sem detalhar. Itallian, CBB, Nátum, Hair Extrattus, Beauty Color, ProBelle e Yamá sem resultado datado.",
   "_obs_rodada_2026_12_01": "Rodada de 01/12/2026: buscas nas 11 marcas não trouxeram nenhum lançamento NOVO datado desde 15/11. Listas mantidas sem alteração. Widi Care: só PhytoBerry/Jubinha/Curvas Mágicas. Truss: só campanhas e diretor criativo (jul/2026). Santa Clara: escovas seco/molhado e Santa Clarinha seguem em pré-lançamento. Marco Boni: só linhas Disney sem data e entrevista de jun/2026. Itallian, Yamá, CBB, Nátum, Hair Extrattus, Beauty Color e ProBelle sem resultado datado.",
-  "_obs_rodada_2026_12_03": "Rodada de 03/12/2026: buscas (Truss, Widi Care, Santa Clara, Marco Boni, Itallian, Yamá, Nátum, ProBelle) não trouxeram nenhum lançamento NOVO datado desde 01/12. Listas mantidas sem alteração. Truss: só diretor criativo e renovação Marina Ruy Barbosa. Widi Care: só PhytoBerry/Jubinha/Curvas Mágicas. Santa Clara: escovas seco/molhado e Santa Clarinha seguem em pré-lançamento. Demais marcas sem resultado datado; CBB, Hair Extrattus e Beauty Color não reconfirmadas nesta rodada."
+  "_obs_rodada_2026_12_03": "Rodada de 03/12/2026: buscas (Truss, Widi Care, Santa Clara, Marco Boni, Itallian, Yamá, Nátum, ProBelle) não trouxeram nenhum lançamento NOVO datado desde 01/12. Listas mantidas sem alteração. Truss: só diretor criativo e renovação Marina Ruy Barbosa. Widi Care: só PhytoBerry/Jubinha/Curvas Mágicas. Santa Clara: escovas seco/molhado e Santa Clarinha seguem em pré-lançamento. Demais marcas sem resultado datado; CBB, Hair Extrattus e Beauty Color não reconfirmadas nesta rodada.",
+  "_obs_rodada_2026_12_15": "Rodada de 15/12/2026: 1 entrada — Widi Care Juba Tranças (saiu de 'em observação', já à venda); saíram os cremes de pentear PhytoManga por curvatura (sem selo NOVO). Reconfirmados em página oficial: Widi Care (PhytoBerry e óleos Salva), Nátum (Perfect Curls), Hair Extrattus (os 3 itens, na coleção Lançamentos; preços atuais maiores que os citados em set/2026), ProBelle (Acidificante SOS e Force Ultra), Beauty Color (Milagre Anti-Danos, post de 09/04/2026). Truss: site oficial fora do ar na leitura, itens mantidos sem reconfirmação. Avaliada e NÃO incluída: linha Unique Blond — Máscara Reconstrutora 250ml (R$ 239,99) e Óleo Elixir 50ml (R$ 149,99) são de revenda, mas não há data de lançamento confirmada; o Reconstrutor Capilar Imediato Unique Blond (A Gazeta, 03/12/2026) é de uso exclusivamente profissional. Santa Clara: escovas seco/molhado, Raízes e Santa Clarinha seguem sem chegada ao varejo confirmada. Marco Boni, Itallian e Yamá: sites lidos, nenhum produto com selo de lançamento. CBB: sem resultado. Itens dessas marcas mantidos."
 }
