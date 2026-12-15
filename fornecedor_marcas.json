@@ -1,8 +1,10 @@
 {
   "_descricao": "Mapeamento Fornecedor (CNPJ ou substring do Nome/RazaoSocial) → Marca no ERP. Usado pela skill quando a descrição dos produtos da NFe NÃO contém o nome da marca (caso da Kamaleão Color: produtos descritos como 'MASCARA PIGMENTANTE FLAMINGO 100ML KC'). EDITÁVEL manualmente — adicionar entradas conforme novos fornecedores apareçam.",
   "_formato": "CNPJ (14 dígitos sem pontuação) → marca | Nome contendo substring → marca",
-  "_ultima_edicao": "2026-12-15: FOCO = Loreal+Itallian+Vizzela+Medicube (grafia correta Vizzela, 2 Z). Medicube=921, Vizzela=1100.",
+  "_ultima_edicao": "2026-12-15b: HL COSMETICOS (CNPJ 45911896, fabricante da Vizzela) = Vizzela, p/ NFs 3736/3737. Executiva Distribuidora (CNPJ 05870616000137) = Hidramais (marca Hydra+, grupo ERP HIDRAMAIS=820). | 2026-12-15: FOCO = Loreal+Itallian+Vizzela+Medicube (grafia correta Vizzela, 2 Z). Medicube=921, Vizzela=1100.",
   "por_cnpj": {
+    "45911896000280": "Vizzela",
+    "05870616000137": "Hidramais",
     "48952018000110": "Vizzela",
     "06126316000100": "MultiBag",
     "25249077000120": "Mari Maria",
@@ -77,6 +79,8 @@
     "MEGA BELL": "Mega Bell",
     "LOGIKA DISTRIBUIDORA": "Beauty Color",
     "NETWORK BEAUTY": "Itallian",
+    "HL COSMETICOS": "Vizzela",
+    "EXECUTIVA DISTRIBUIDORA": "Hidramais",
     "BENESA": "Catharine Hill",
     "ZAKAT": "Salon Line",
     "LMB COSMETICOS": "Let me be",
