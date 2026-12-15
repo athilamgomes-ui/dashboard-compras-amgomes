@@ -547,6 +547,6 @@ mapeamento. Após mapear: 15/15 preços associados.
 - Alteração: `fornecedor_marcas.json` `por_cnpj` apenas. NÃO entra em `marca_ids.json`.
 
 ## 2026-12-15 — FOCO Distribuição vira multi-marca
-- `fornecedor_marcas.json` por_nome_substring: `FOCO DISTRIBUICAO E LOGISTICA` passou de `Loreal` para `Loreal+Itallian+Vizella+Skincare`.
-- Motivo: FOCO entregou mercadoria Itallian (PV Itallian 933.884 → MissBeleza Santarém, PED 190472/DI 2233), além de Vizella e Skincare. Com marca única, a precificação rotulava a NF inteira como Loreal e puxava preço atual errado; multi-marca resolve item a item pelo EAN/ref no relatório de cada marca.
-- Loreal (387) e Itallian (162) já em marca_ids. **Vizella e Skincare pendentes de código de marca do ERP** — adicionar em marca_ids para fecharem o preço atual.
+- `fornecedor_marcas.json` por_nome_substring: `FOCO DISTRIBUICAO E LOGISTICA` passou de `Loreal` para `Loreal+Itallian+Vizella+Medicube`.
+- Motivo: FOCO entregou mercadoria Itallian (PV Itallian 933.884 → MissBeleza Santarém, PED 190472/DI 2233), além de Vizella e Medicube. Com marca única, a precificação rotulava a NF inteira como Loreal e puxava preço atual errado; multi-marca resolve item a item pelo EAN/ref no relatório de cada marca.
+- Loreal (387) e Itallian (162) já em marca_ids. **Vizella e Medicube pendentes de código de marca do ERP** — adicionar em marca_ids para fecharem o preço atual.

@@ -1,7 +1,7 @@
 {
   "_descricao": "Mapeamento Fornecedor (CNPJ ou substring do Nome/RazaoSocial) → Marca no ERP. Usado pela skill quando a descrição dos produtos da NFe NÃO contém o nome da marca (caso da Kamaleão Color: produtos descritos como 'MASCARA PIGMENTANTE FLAMINGO 100ML KC'). EDITÁVEL manualmente — adicionar entradas conforme novos fornecedores apareçam.",
   "_formato": "CNPJ (14 dígitos sem pontuação) → marca | Nome contendo substring → marca",
-  "_ultima_edicao": "2026-12-15: FOCO DISTRIBUICAO virou multi-marca (Loreal+Itallian+Vizella+Skincare); antes era so Loreal e rotulava NF de Itallian como Loreal. Vizella/Skincare pendentes de codigo ERP em marca_ids.",
+  "_ultima_edicao": "2026-12-15: FOCO multi-marca = Loreal+Itallian+Vizella+Medicube (corrigido Skincare->Medicube). Vizella/Medicube pendentes de codigo ERP em marca_ids.",
   "por_cnpj": {
     "48952018000110": "Vizzela",
     "06126316000100": "MultiBag",
@@ -90,7 +90,7 @@
     "BOSO COMERCIO DE COSMETICOS": "Prohall",
     "BECOREL": "Igora",
     "FRANCA PLUS": "Varcare+Nathydras",
-    "FOCO DISTRIBUICAO E LOGISTICA": "Loreal+Itallian+Vizella+Skincare",
+    "FOCO DISTRIBUICAO E LOGISTICA": "Loreal+Itallian+Vizella+Medicube",
     "BLUE COSMETICS": "Widi Care",
     "MADAME LIS": "Madame Liss",
     "MOTIVO INDUSTRIA": "Lisse",
