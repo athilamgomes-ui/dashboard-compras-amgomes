@@ -550,3 +550,7 @@ mapeamento. Após mapear: 15/15 preços associados.
 - `fornecedor_marcas.json` por_nome_substring: `FOCO DISTRIBUICAO E LOGISTICA` passou de `Loreal` para `Loreal+Itallian+Vizella+Medicube`.
 - Motivo: FOCO entregou mercadoria Itallian (PV Itallian 933.884 → MissBeleza Santarém, PED 190472/DI 2233), além de Vizella e Medicube. Com marca única, a precificação rotulava a NF inteira como Loreal e puxava preço atual errado; multi-marca resolve item a item pelo EAN/ref no relatório de cada marca.
 - Loreal (387) e Itallian (162) já em marca_ids. **Vizella e Medicube pendentes de código de marca do ERP** — adicionar em marca_ids para fecharem o preço atual.
+
+## 2026-12-15 — Vizella e Medicube cadastradas (marca_ids)
+- `marca_ids.json`: `Vizella` → [1100], `Medicube` → [921] (códigos de marca do ERP, informados pelo Athila).
+- Ambas distribuídas pelo FOCO Distribuição (já no `+` multi-marca). Agora puxam preço atual no relatório de preços do ERP.
