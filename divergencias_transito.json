@@ -46,15 +46,6 @@
    "sem_un": 1
   },
   {
-   "loja": "L3",
-   "nf": "169518",
-   "forn": "LABOTRAT DISTRIBUIDORA DE PRODUTOS",
-   "qt": 691,
-   "data": "2026-11-18",
-   "marcas": {},
-   "sem_un": 691
-  },
-  {
    "loja": "L4",
    "nf": "140",
    "forn": "JS ALTAMIRA COMERCIO DE PNEUS LTDA",
@@ -125,51 +116,6 @@
    "data": "2026-11-30",
    "marcas": {},
    "sem_un": 46
-  },
-  {
-   "loja": "L5",
-   "nf": "1291597",
-   "forn": "BELLIZ IND. COM. IMP. E EXP. LTDA",
-   "qt": 58,
-   "data": "2026-11-26",
-   "marcas": {},
-   "sem_un": 58
-  },
-  {
-   "loja": "L5",
-   "nf": "1291598",
-   "forn": "BELLIZ IND. COM. IMP. E EXP. LTDA",
-   "qt": 444,
-   "data": "2026-11-26",
-   "marcas": {},
-   "sem_un": 444
-  },
-  {
-   "loja": "L5",
-   "nf": "1291599",
-   "forn": "BELLIZ IND. COM. IMP. E EXP. LTDA",
-   "qt": 10,
-   "data": "2026-11-26",
-   "marcas": {},
-   "sem_un": 10
-  },
-  {
-   "loja": "L5",
-   "nf": "1291601",
-   "forn": "BELLIZ IND. COM. IMP. E EXP. LTDA",
-   "qt": 11,
-   "data": "2026-11-26",
-   "marcas": {},
-   "sem_un": 11
-  },
-  {
-   "loja": "L5",
-   "nf": "1291602",
-   "forn": "BELLIZ IND. COM. IMP. E EXP. LTDA",
-   "qt": 22,
-   "data": "2026-11-26",
-   "marcas": {},
-   "sem_un": 22
   }
  ],
  "fora_curva": [
@@ -313,6 +259,17 @@
   },
   {
    "loja": "L5",
+   "nf": "10006",
+   "forn": "M.D.BOSO COMERCIO DE COSMETICOS LT",
+   "qt": 0,
+   "data": "2026-12-15",
+   "marcas": {
+    "Prohall": 0
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L5",
    "nf": "31576",
    "forn": "APICE COSMETICS SA",
    "qt": 728,
@@ -370,28 +327,6 @@
   },
   {
    "loja": "L5",
-   "nf": "115628",
-   "forn": "EL BEAUTY COSMETICOS COMERCIO IMPO",
-   "qt": 436,
-   "data": "2026-11-23",
-   "marcas": {
-    "Felps": 436
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
-   "nf": "115630",
-   "forn": "EL BEAUTY COSMETICOS COMERCIO IMPO",
-   "qt": 9,
-   "data": "2026-11-23",
-   "marcas": {
-    "Felps": 9
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
    "nf": "227628",
    "forn": "LOGIKA DISTRIBUIDORA DE COSMETICOS",
    "qt": 960,
@@ -411,17 +346,6 @@
     "Santa Clara": 1833
    },
    "sem_un": 0
-  },
-  {
-   "loja": "L5",
-   "nf": "1291596",
-   "forn": "BELLIZ IND. COM. IMP. E EXP. LTDA",
-   "qt": 1190,
-   "data": "2026-11-26",
-   "marcas": {
-    "Belliz": 90
-   },
-   "sem_un": 1100
   }
  ]
 }
