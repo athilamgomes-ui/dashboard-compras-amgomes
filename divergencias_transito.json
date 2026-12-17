@@ -101,15 +101,6 @@
   },
   {
    "loja": "L5",
-   "nf": "328",
-   "forn": "PELO E PELE DISTRIBUIDORA ATACADIS",
-   "qt": 312,
-   "data": "2026-11-30",
-   "marcas": {},
-   "sem_un": 312
-  },
-  {
-   "loja": "L5",
    "nf": "48865",
    "forn": "FOCO DISTRIBUICAO E LOGISTICA LTDA",
    "qt": 46,
@@ -248,17 +239,6 @@
   },
   {
    "loja": "L5",
-   "nf": "1243",
-   "forn": "R S COMERCIO E INDUSTRIA DE ELETRO",
-   "qt": 30,
-   "data": "2026-11-25",
-   "marcas": {
-    "Kizzen": 30
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
    "nf": "10006",
    "forn": "M.D.BOSO COMERCIO DE COSMETICOS LT",
    "qt": 0,
@@ -333,17 +313,6 @@
    "data": "2026-11-27",
    "marcas": {
     "Beauty Color": 960
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
-   "nf": "735664",
-   "forn": "SANTA CLARA MANUFATURA E COSMETICO",
-   "qt": 1833,
-   "data": "2026-11-23",
-   "marcas": {
-    "Santa Clara": 1833
    },
    "sem_un": 0
   }
