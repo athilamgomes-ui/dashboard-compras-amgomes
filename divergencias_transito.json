@@ -11,6 +11,15 @@
   },
   {
    "loja": "L1",
+   "nf": "688",
+   "forn": "R DA S COSTA E MENDONCA - TECIDOS ",
+   "qt": 2,
+   "data": "2026-12-18",
+   "marcas": {},
+   "sem_un": 2
+  },
+  {
+   "loja": "L1",
    "nf": "4533",
    "forn": "INOVARE COMERCIO DE COSMETICOS LTD",
    "qt": 195,
@@ -101,6 +110,15 @@
   },
   {
    "loja": "L5",
+   "nf": "14",
+   "forn": "MISSBELEZA SANTAREM LTDA",
+   "qt": 2,
+   "data": "2026-12-18",
+   "marcas": {},
+   "sem_un": 2
+  },
+  {
+   "loja": "L5",
    "nf": "48865",
    "forn": "FOCO DISTRIBUICAO E LOGISTICA LTDA",
    "qt": 46,
@@ -111,30 +129,8 @@
  ],
  "fora_curva": [
   {
-   "loja": "L1",
-   "nf": "22511",
-   "forn": "BRK LABORATORIOS LTDA",
-   "qt": 258,
-   "data": "2026-12-01",
-   "marcas": {
-    "Bellkit": 258
-   },
-   "sem_un": 0
-  },
-  {
    "loja": "L3",
    "nf": "22513",
-   "forn": "BRK LABORATORIOS LTDA",
-   "qt": 258,
-   "data": "2026-12-01",
-   "marcas": {
-    "Bellkit": 258
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L4",
-   "nf": "22512",
    "forn": "BRK LABORATORIOS LTDA",
    "qt": 258,
    "data": "2026-12-01",
@@ -170,6 +166,17 @@
    "sem_un": 0
   },
   {
+   "loja": "L1",
+   "nf": "207767",
+   "forn": "Network Beauty Fashion Cosmetica L",
+   "qt": 750,
+   "data": "2026-12-17",
+   "marcas": {
+    "Itallian": 750
+   },
+   "sem_un": 0
+  },
+  {
    "loja": "L3",
    "nf": "31578",
    "forn": "APICE COSMETICS SA",
@@ -189,6 +196,28 @@
    "data": "2026-12-14",
    "marcas": {
     "Yama": 543
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L3",
+   "nf": "57184",
+   "forn": "QUMORY DISTRIBUIDORA DE COSMETICOS",
+   "qt": 66,
+   "data": "2026-12-19",
+   "marcas": {
+    "Yama": 66
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L3",
+   "nf": "207785",
+   "forn": "Network Beauty Fashion Cosmetica L",
+   "qt": 656,
+   "data": "2026-12-17",
+   "marcas": {
+    "Itallian": 656
    },
    "sem_un": 0
   },
@@ -234,6 +263,17 @@
    "data": "2026-12-14",
    "marcas": {
     "Yama": 612
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L4",
+   "nf": "207762",
+   "forn": "Network Beauty Fashion Cosmetica L",
+   "qt": 762,
+   "data": "2026-12-17",
+   "marcas": {
+    "Itallian": 762
    },
    "sem_un": 0
   },
@@ -302,6 +342,17 @@
    "data": "2026-12-11",
    "marcas": {
     "Yama": 570
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L5",
+   "nf": "113743",
+   "forn": "R C DISTRIBUICAO E COMERCIO LTDA",
+   "qt": 35,
+   "data": "2026-12-16",
+   "marcas": {
+    "Lizze": 35
    },
    "sem_un": 0
   },
