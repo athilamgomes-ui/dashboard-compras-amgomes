@@ -157,17 +157,6 @@
    "sem_un": 0
   },
   {
-   "loja": "L1",
-   "nf": "207767",
-   "forn": "Network Beauty Fashion Cosmetica L",
-   "qt": 750,
-   "data": "2026-12-17",
-   "marcas": {
-    "Itallian": 750
-   },
-   "sem_un": 0
-  },
-  {
    "loja": "L3",
    "nf": "31578",
    "forn": "APICE COSMETICS SA",
@@ -258,17 +247,6 @@
    "sem_un": 0
   },
   {
-   "loja": "L4",
-   "nf": "207762",
-   "forn": "Network Beauty Fashion Cosmetica L",
-   "qt": 762,
-   "data": "2026-12-17",
-   "marcas": {
-    "Itallian": 762
-   },
-   "sem_un": 0
-  },
-  {
    "loja": "L5",
    "nf": "10006",
    "forn": "M.D.BOSO COMERCIO DE COSMETICOS LT",
@@ -276,18 +254,6 @@
    "data": "2026-12-15",
    "marcas": {
     "Prohall": 0
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
-   "nf": "31576",
-   "forn": "APICE COSMETICS SA",
-   "qt": 728,
-   "data": "2026-11-30",
-   "marcas": {
-    "Apice": 688,
-    "Mirra": 40
    },
    "sem_un": 0
   },
