@@ -116,20 +116,18 @@
    "data": "2026-12-18",
    "marcas": {},
    "sem_un": 2
+  },
+  {
+   "loja": "L5",
+   "nf": "50255",
+   "forn": "FOCO DISTRIBUICAO E LOGISTICA LTDA",
+   "qt": 43,
+   "data": "2026-12-23",
+   "marcas": {},
+   "sem_un": 43
   }
  ],
  "fora_curva": [
-  {
-   "loja": "L3",
-   "nf": "22513",
-   "forn": "BRK LABORATORIOS LTDA",
-   "qt": 258,
-   "data": "2026-12-01",
-   "marcas": {
-    "Bellkit": 258
-   },
-   "sem_un": 0
-  },
   {
    "loja": "L5",
    "nf": "22514",
