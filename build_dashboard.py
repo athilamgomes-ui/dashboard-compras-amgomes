@@ -61,8 +61,15 @@ def fornecedor_sem_marca_ok(nome):
 HOJE = datetime.now()
 ANO = HOJE.year
 MES = HOJE.month
-LOJAS = ['L1','L3','L4','L5']
-EMP_TO_LOJA = {1:'L1', 3:'L3', 4:'L4', 10:'L5'}
+# ⚠️ 25/12/2026: a lista de lojas e o de-para de empresa saem do `_lojas_meta` do
+# curva_marcas.json — NÃO escrever loja fixa aqui. Antes estavam cravados em 5 arquivos e a L6
+# (MissBeleza Express, emp 12, inaugurada 16/11) ficou de fora por semanas: as compras dela não
+# apareciam em lugar nenhum e o total do grupo mentia em silêncio. Para incluir uma loja nova,
+# basta criar o bloco dela em curva_marcas.json + _lojas_meta.
+_META = curva.get('_lojas_meta', {})
+LOJAS = [l for l in curva if not l.startswith('_')]
+EMP_TO_LOJA = {int(v['empresa_id']): l for l, v in _META.items() if l in LOJAS}
+assert LOJAS and len(EMP_TO_LOJA) == len(LOJAS), f"curva_marcas.json: loja sem empresa_id em _lojas_meta ({LOJAS} x {EMP_TO_LOJA})"
 
 # ============ ETAPA 3: Mesclar saldos das 4 lojas ============
 saldos = raw['saldos']  # {L1:{brandName:{prods:[]}}, ...}
@@ -147,10 +154,8 @@ for marca_name in sorted(curva_all):
                 if cod not in prod_by_code:
                     prod_by_code[cod] = {
                         'codigo': cod, 'descricao': p['d'], 'referencia': p['r'],
-                        'L1':{'vendas':0,'saldo':0,'transito':0},
-                        'L3':{'vendas':0,'saldo':0,'transito':0},
-                        'L4':{'vendas':0,'saldo':0,'transito':0},
-                        'L5':{'vendas':0,'saldo':0,'transito':0},
+                        # por loja, derivado de LOJAS (curva_marcas.json) — não escrever loja fixa
+                        **{l: {'vendas':0,'saldo':0,'transito':0} for l in LOJAS},
                     }
                 prod_by_code[cod][loja] = {'vendas':p['v'], 'saldo':p['s'], 'transito':p['t']}
                 lojas_tot[loja]['vendas_60d'] += p['v']
@@ -444,8 +449,7 @@ def add_transito_produto(mk, loja, prod_nfe, qty, pend_floor=False):
         if not novo:
             novo = {
                 'codigo': f'NF-{cprod}', 'descricao': prod_nfe.get('DescricaoProduto',''), 'referencia': cprod,
-                'L1':{'vendas':0,'saldo':0,'transito':0}, 'L3':{'vendas':0,'saldo':0,'transito':0},
-                'L4':{'vendas':0,'saldo':0,'transito':0}, 'L5':{'vendas':0,'saldo':0,'transito':0},
+                **{l: {'vendas':0,'saldo':0,'transito':0} for l in LOJAS},
                 '_origem': 'NFe pendente'
             }
             mk['produtos'].append(novo)
@@ -589,7 +593,7 @@ for mk in marcas_out:
 # Inclui:
 # A) NFs lançadas nos últimos 30 dias (data_lancamento recente) — independente do mês de emissão.
 # B) NFes pendentes com emissão no mês corrente (mantém comportamento).
-chegadas = {'mes':MES, 'ano':ANO, 'L1':[],'L3':[],'L4':[],'L5':[]}
+chegadas = {'mes':MES, 'ano':ANO, **{l: [] for l in LOJAS}}
 # A) lançadas nos últimos 45 dias (data de lançamento no ERP), independente do mês de emissão.
 CUTOFF_CHEGADAS = HOJE - timedelta(days=45)
 nfs_lancadas_keys = set()  # para dedup vs pendentes
@@ -748,10 +752,7 @@ if LANCAMENTOS_PATH.exists():
                     'codigo': f"LANC-{marca_nome[:3].upper()}-{len(mk['produtos'])+1:03d}",
                     'descricao': nome_lanc,
                     'referencia': item.get('categoria',''),
-                    'L1': {'vendas': 0, 'saldo': 0, 'transito': 0},
-                    'L3': {'vendas': 0, 'saldo': 0, 'transito': 0},
-                    'L4': {'vendas': 0, 'saldo': 0, 'transito': 0},
-                    'L5': {'vendas': 0, 'saldo': 0, 'transito': 0},
+                    **{l: {'vendas': 0, 'saldo': 0, 'transito': 0} for l in LOJAS},
                     '_lancamento': True,
                     '_lancamento_qtd_sugerida': qtd_loja,
                     '_lancamento_fonte': item.get('fonte',''),

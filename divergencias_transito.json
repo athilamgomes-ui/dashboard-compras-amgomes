@@ -125,6 +125,24 @@
    "data": "2026-12-23",
    "marcas": {},
    "sem_un": 43
+  },
+  {
+   "loja": "L6",
+   "nf": "315",
+   "forn": "MISSBELEZA SANTAREM LTDA",
+   "qt": 1,
+   "data": "2026-11-17",
+   "marcas": {},
+   "sem_un": 1
+  },
+  {
+   "loja": "L6",
+   "nf": "384",
+   "forn": "MISSBELEZA SANTAREM LTDA",
+   "qt": 13,
+   "data": "2026-12-22",
+   "marcas": {},
+   "sem_un": 13
   }
  ],
  "fora_curva": [
@@ -308,6 +326,28 @@
    "data": "2026-11-27",
    "marcas": {
     "Beauty Color": 960
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L6",
+   "nf": "387",
+   "forn": "MISSBELEZA SANTAREM LTDA",
+   "qt": 908,
+   "data": "2026-12-24",
+   "marcas": {
+    "Santa Clara": 318
+   },
+   "sem_un": 590
+  },
+  {
+   "loja": "L6",
+   "nf": "57107",
+   "forn": "QUMORY DISTRIBUIDORA DE COSMETICOS",
+   "qt": 558,
+   "data": "2026-12-18",
+   "marcas": {
+    "Yama": 558
    },
    "sem_un": 0
   }

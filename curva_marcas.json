@@ -1,6 +1,6 @@
 {
   "_descricao": "Curva de LUCRO por loja (definição do Athila, 25/08/2026). S = margem de lucro 17% ou mais E não pode faltar na loja — prioridade máxima de compra. A = também lucro alto, mas entre uma A e uma S, a S tem prioridade na compra. B = compramos quando as S e A já estão bem abastecidas e ainda há espaço/orçamento. NÃO é curva de giro nem de importância comercial: é lucro + risco de ruptura. Editável manualmente.",
-  "_ultima_edicao": "2026-12-10: REVERTIDO o rebaixamento de 09/12 — eu tinha entendido errado o \"vou manter dessa forma mesmo\". Hair Extrattus, Santa Clara e Marco Boni VOLTAM para S nas 4 lojas; Cadiveu segue A. Nada mudou em relacao a 08/12. | 2026-12-09: Athila moveu Hair Extrattus, Santa Clara e Marco Boni de S para A nas 4 lojas (confirmado depois de eu apontar que as 3 eram S, nao inclusao nova). Cadiveu ja era A, sem mudanca. Efeito: saem do card \"S no ponto de pedir\", perdem prioridade na ordenacao e a trava de 45 dias entre pedidos. | 2026-09-28c: Cless (54), Dona Pele (310) e Payot (937) curva B nas 4 lojas (pedido do Athila: \"mapeie todas as NFes em todas as lojas\"). As 3 ja tinham grupo e estoque no ERP nas 4 lojas mas nao estavam na curva. | 2026-09-28b: Lisse (307, grupo LISSE PROFISSIONAL) curva B nas 4 lojas (pedido do Athila) — as 4 ja tinham estoque (L1 109, L3 84, L4 24, L5 87 un) mas a marca nao estava na curva, entao nao era lida. | 2026-09-28: Madame Liss (907, forn MADAME LIS) curva B nas 4 lojas (pedido do Athila). Hoje so a L4 tem produtos taggeados no grupo MADAMELIS (14 prod, 116 un, zero venda); a NF 4064 entrou pela L1. | 2026-09-08: Prohall (1107, forn M.D.BOSO COMERCIO DE COSMETICOS) curva B em L1 e L5 — as duas lojas compraram (L1 R$13.290 + L5 R$4.428, ambas pendentes). | 2026-08-20: Wella (910, forn Tibia) curva B em L1 — NAO tem grupo no relatorio de saldo ainda; entra p/ o valor da NF 50 contar em compras_mensais_rs. Saldo/cobertura so depois de taggear os produtos no grupo Wella no ERP (licao Japinha). | 2026-08-05: Elseve (L'Oreal Paris, grupo ELSEVE no ERP, forn Okajima) curva B em L3/L5 — tinha grupo e saldo no ERP mas nao estava na curva, entao a cobertura nunca era lida. | 2026-08-04c: Bauny (cod 1078, forn FFE E FRAIHA) curva B nas 4 lojas — já tinha estoque em todas (L1 21, L3 19, L4 14, L5 50 produtos) | 2026-08-04: notas ja lançadas no ERP sem marca classificada (attribute_nota vazio) -> Nathydras+Varcare curva B (L1,L3,L5, forn Franca Plus, split multi-marca); Inoar curva B (L3, forn Alekosmetica); Raavi curva B (L3, forn DEDC); Real Love curva B (L4,L5, forn Real Love Cosmeticos); Maria Margarida curva B (L5, forn C&D Comercio) | 2026-07-01: Salon Line (nova, forn ZAKAT, cod 56) adicionada curva B todas lojas; Let me be ganhou codigo ERP 936 (ja era curva A)",
+  "_ultima_edicao": "2026-12-25b: curva da L6 montada com as 57 marcas que a Express REALMENTE tem (saldo ou venda no ERP), espelhando a classificacao da L5 por marca — 12 S, 18 A, 27 B. Cobrem 68% do saldo e 60% das vendas da loja; o resto e marca que o grupo nao acompanha na curva em loja nenhuma. NAO copiei a curva inteira da L5 pra nao encher o painel de marca que a Express nem trabalha. | 2026-12-25: L6 = MissBeleza Express (emp 12, SANTAREM — o CLAUDE.md dizia Altamira, esta desatualizado; ver memoria l6_express_santarem) entrou no dashboard de compras. Curva comeca VAZIA e sera preenchida pelas marcas que a loja realmente tem, espelhando a classificacao da L5. | 2026-12-10: REVERTIDO o rebaixamento de 09/12 — eu tinha entendido errado o \"vou manter dessa forma mesmo\". Hair Extrattus, Santa Clara e Marco Boni VOLTAM para S nas 4 lojas; Cadiveu segue A. Nada mudou em relacao a 08/12. | 2026-12-09: Athila moveu Hair Extrattus, Santa Clara e Marco Boni de S para A nas 4 lojas (confirmado depois de eu apontar que as 3 eram S, nao inclusao nova). Cadiveu ja era A, sem mudanca. Efeito: saem do card \"S no ponto de pedir\", perdem prioridade na ordenacao e a trava de 45 dias entre pedidos. | 2026-09-28c: Cless (54), Dona Pele (310) e Payot (937) curva B nas 4 lojas (pedido do Athila: \"mapeie todas as NFes em todas as lojas\"). As 3 ja tinham grupo e estoque no ERP nas 4 lojas mas nao estavam na curva. | 2026-09-28b: Lisse (307, grupo LISSE PROFISSIONAL) curva B nas 4 lojas (pedido do Athila) — as 4 ja tinham estoque (L1 109, L3 84, L4 24, L5 87 un) mas a marca nao estava na curva, entao nao era lida. | 2026-09-28: Madame Liss (907, forn MADAME LIS) curva B nas 4 lojas (pedido do Athila). Hoje so a L4 tem produtos taggeados no grupo MADAMELIS (14 prod, 116 un, zero venda); a NF 4064 entrou pela L1. | 2026-09-08: Prohall (1107, forn M.D.BOSO COMERCIO DE COSMETICOS) curva B em L1 e L5 — as duas lojas compraram (L1 R$13.290 + L5 R$4.428, ambas pendentes). | 2026-08-20: Wella (910, forn Tibia) curva B em L1 — NAO tem grupo no relatorio de saldo ainda; entra p/ o valor da NF 50 contar em compras_mensais_rs. Saldo/cobertura so depois de taggear os produtos no grupo Wella no ERP (licao Japinha). | 2026-08-05: Elseve (L'Oreal Paris, grupo ELSEVE no ERP, forn Okajima) curva B em L3/L5 — tinha grupo e saldo no ERP mas nao estava na curva, entao a cobertura nunca era lida. | 2026-08-04c: Bauny (cod 1078, forn FFE E FRAIHA) curva B nas 4 lojas — já tinha estoque em todas (L1 21, L3 19, L4 14, L5 50 produtos) | 2026-08-04: notas ja lançadas no ERP sem marca classificada (attribute_nota vazio) -> Nathydras+Varcare curva B (L1,L3,L5, forn Franca Plus, split multi-marca); Inoar curva B (L3, forn Alekosmetica); Raavi curva B (L3, forn DEDC); Real Love curva B (L4,L5, forn Real Love Cosmeticos); Maria Margarida curva B (L5, forn C&D Comercio) | 2026-07-01: Salon Line (nova, forn ZAKAT, cod 56) adicionada curva B todas lojas; Let me be ganhou codigo ERP 936 (ja era curva A)",
   "L1": {
     "_loja": "Casa da Beleza Altamira (Empresa 1)",
     "A": [
@@ -246,6 +246,72 @@
       "Marco Boni"
     ]
   },
+  "L6": {
+    "_loja": "MissBeleza Express Santarém (Empresa 12)",
+    "A": [
+      "Apice",
+      "Bruna Tavares",
+      "Cadiveu",
+      "Cinco",
+      "Colorama",
+      "Dafu",
+      "Depilflax",
+      "Gama",
+      "Latika",
+      "Let me be",
+      "Lizze",
+      "MQ",
+      "Mari Maria",
+      "Mundial",
+      "Otimo",
+      "Risque",
+      "Vizzela",
+      "ZGY"
+    ],
+    "B": [
+      "Bauny",
+      "Belliz",
+      "Catharine Hill",
+      "Cless",
+      "Dagua Natural",
+      "Depil Bella",
+      "Depimiel",
+      "Igora",
+      "Impala",
+      "Inoar",
+      "Kamaleao",
+      "Kiss",
+      "Kizzen",
+      "La Bening",
+      "Lisse",
+      "Madame Liss",
+      "Mega Bell",
+      "Mirra",
+      "Mutari",
+      "Nathydras",
+      "Payot",
+      "Prohall",
+      "Real Love",
+      "Repos",
+      "Salon Line",
+      "Softhair",
+      "Varcare"
+    ],
+    "S": [
+      "Beauty Color",
+      "CBB",
+      "Felps",
+      "Hair Extrattus",
+      "Itallian",
+      "Marco Boni",
+      "Natum",
+      "ProBelle",
+      "Santa Clara",
+      "Truss",
+      "Widi Care",
+      "Yama"
+    ]
+  },
   "_lojas_meta": {
     "L1": {
       "empresa_id": 1,
@@ -265,6 +331,11 @@
     "L5": {
       "empresa_id": 10,
       "nome": "MissBeleza Santarém",
+      "cidade": "Santarém"
+    },
+    "L6": {
+      "empresa_id": 12,
+      "nome": "MissBeleza Express",
       "cidade": "Santarém"
     }
   }

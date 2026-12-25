@@ -40,7 +40,8 @@ def chegadas_keys(dados):
     """Retorna dict {(loja,nf,fornecedor): origem} para todas as chegadas_mes."""
     out = {}
     ch = dados.get('chegadas_mes', {}) or {}
-    for loja in ('L1','L3','L4','L5'):
+    # lojas = as chaves de chegadas_mes (menos 'mes'/'ano'); assim loja nova entra sozinha
+    for loja in [k for k in ch if k not in ('mes','ano')]:
         for x in (ch.get(loja) or []):
             key = (loja, str(x.get('nf','')), x.get('fornecedor',''))
             out[key] = x.get('origem','')
@@ -79,7 +80,7 @@ def main():
         cN = chegadas_keys(new)
         cP = chegadas_keys(prev)
         ch_new = new.get('chegadas_mes', {}) or {}
-        for loja in ('L1','L3','L4','L5'):
+        for loja in [k for k in ch_new if k not in ('mes','ano')]:
             for x in (ch_new.get(loja) or []):
                 key = (loja, str(x.get('nf','')), x.get('fornecedor',''))
                 if key not in cP:

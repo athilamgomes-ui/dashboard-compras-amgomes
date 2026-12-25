@@ -9,6 +9,21 @@
 
 **Pasta:** `/Users/elkgomes/Desktop/claude/compras/`
 
+⚠️ **LOJA NOVA: mexer SÓ no `curva_marcas.json` (25/12/2026).** A lista de lojas e o de-para
+empresa→loja agora saem do bloco `_lojas_meta` desse arquivo; `build_dashboard.py` e
+`reconcilia_transito.py` leem de lá (com `assert` se faltar `empresa_id`), `compute_diff.py` deriva
+das chaves de `chegadas_mes`, e o HTML usa `LOJAS_ATIVAS()` lendo `DATA.curva`. **Só o coletor
+(`dashboard-equipe/scripts/coleta_compras.mjs`) ainda tem a lista fixa** — `EMPRESAS` +
+`EMP_TO_LOJA`, que é onde a empresa do ERP entra. Antes a lista estava cravada em 5 arquivos e a
+**L6 (MissBeleza Express, emp 12, aberta em 16/11/2026) ficou mais de um mês fora**: as compras
+dela não apareciam em lugar nenhum e o total do grupo mentia sem erro visível.
+⚠️ **L6 fica em SANTARÉM**, não em Altamira (o CLAUDE.md global está desatualizado; CNPJ
+53.293.772/**0002**-06, filial da MissBeleza Santarém). Consequências já aplicadas: **NÃO** entra
+em `LOJAS_DIVIDE_ENTRADA`/`ALTAMIRA_IRMA` (a regra do ÷2 é só L1↔L4); par de transferência é
+**L5↔L6**; no cruzamento com o app de Planejamento agrega como **SANTAREM**. ⚠️ O planejamento/OTB
+e a precificação ainda tratam L6 como ALTAMIRA (`LOJA_TO_GROUP`) — enquanto não corrigirem lá, o
+cruzamento de pedidos da L6 pode não casar.
+
 ⚠️ **SALDO = DUAS PASSADAS NO ERP (16/09/2026).** O relatório de saldo sem `sem_movimentacao` só
 lista produto que se MOVIMENTOU (vendeu em 60d ou entrou no ano) — produto parado sumia com o saldo
 dele (72% do saldo das lojas, ~24,5 mil un nas marcas da curva). `coleta_compras.mjs` agora faz a

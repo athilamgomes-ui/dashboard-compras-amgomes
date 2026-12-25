@@ -25,7 +25,9 @@ dados = json.load(open(_p('dados.json')))
 forn_marcas = json.load(open(_p('fornecedor_marcas.json')))
 curva = json.load(open(_p('curva_marcas.json')))
 ANO = datetime.now().year
-EMP_TO_LOJA = {1:'L1',3:'L3',4:'L4',10:'L5'}
+# lojas e de-para vêm do curva_marcas.json (ver nota em build_dashboard.py)
+LOJAS = [l for l in curva if not l.startswith('_')]
+EMP_TO_LOJA = {int(v['empresa_id']): l for l, v in curva.get('_lojas_meta', {}).items() if l in LOJAS}
 
 # --- Regras de detecção ---
 # BRAND_KEYWORDS: FONTE ÚNICA em marca_keywords.json (compartilhada com build_dashboard.py e o coletor
@@ -75,7 +77,7 @@ def is_ignorado(nome, cnpj=None):
     return any(s.upper() in n for s in ignorar)
 
 curva_brands = set()
-for lj in ('L1','L3','L4','L5'):
+for lj in LOJAS:
     for cv in ('S','A','B'):
         curva_brands.update(curva[lj][cv])
 
@@ -84,7 +86,7 @@ docs_lancados = {str(n['doc']).lstrip('0') for n in raw['notas'] if n.get('doc')
 # trânsito pendente refletido no dashboard, por (marca, loja)
 dash_pend = {}
 for mk in dados['marcas']:
-    for lj in ('L1','L3','L4','L5'):
+    for lj in LOJAS:
         tp = sum(p[lj].get('transito_pend',0) for p in mk['produtos'])
         if tp > 0: dash_pend[(mk['marca'], lj)] = tp
 

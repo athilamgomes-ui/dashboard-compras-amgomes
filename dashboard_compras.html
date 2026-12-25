@@ -194,6 +194,7 @@
         <option value="L3">L3 — Casa Itaituba</option>
         <option value="L4">L4 — MissBeleza Altamira</option>
         <option value="L5">L5 — MissBeleza Santarém</option>
+        <option value="L6">L6 — MissBeleza Express (Santarém)</option>
       </select>
     </label>
     <label>Curva:
@@ -265,7 +266,7 @@
   <div class="card" id="card-transf">
     <h2 style="display:flex;align-items:center;gap:10px;flex-wrap:wrap" onclick="if(event.target.tagName==='BUTTON')return;toggleCard('card-transf')">
       <span class="toggle-icon">▼</span>🔄 Transferências sugeridas entre lojas
-      <span class="muted" style="font-weight:400;font-size:13px">· L1 ↔ L4 (Altamira) · L3 ↔ L5 (Itaituba↔Santarém)</span>
+      <span class="muted" style="font-weight:400;font-size:13px">· L1 ↔ L4 (Altamira) · L3 ↔ L5 (Itaituba↔Santarém) · L5 ↔ L6 (Santarém)</span>
       <span style="margin-left:auto;display:flex;gap:6px">
         <button onclick="event.stopPropagation();exportTransfPDF()" style="padding:5px 10px;border:1px solid var(--border);border-radius:6px;background:#fff;cursor:pointer;font-size:12px">📄 Imprimir/PDF</button>
         <button onclick="event.stopPropagation();exportTransfCSV()" style="padding:5px 10px;border:1px solid var(--border);border-radius:6px;background:#fff;cursor:pointer;font-size:12px">📊 Baixar CSV</button>
@@ -377,11 +378,15 @@ function estoqueCell(s) {
 
 let DATA = null;
 let TRANSF_ULTIMA = []; // sugestões da última renderização, p/ exportação
+// Lojas do painel: saem do próprio dado (DATA.curva), não de lista fixa — foi assim que a L6
+// (MissBeleza Express, emp 12) ficou semanas fora do dashboard sem ninguém ver.
+const LOJAS_ATIVAS = () => Object.keys((DATA && DATA.curva) || {}).filter(k => !k.startsWith('_'));
 const NOMES_LOJA = {
   L1: 'Casa da Beleza Altamira',
   L3: 'Casa da Beleza Itaituba',
   L4: 'MissBeleza Altamira',
-  L5: 'MissBeleza Santarém'
+  L5: 'MissBeleza Santarém',
+  L6: 'MissBeleza Express'
 };
 
 // === Pedidos do app de Planejamento de Compras (Supabase) ===
@@ -390,7 +395,8 @@ const NOMES_LOJA = {
 const SUPABASE_URL = 'https://valhewbvjwdkkvuejrxa.supabase.co';
 const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZhbGhld2J2andka2t2dWVqcnhhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE3MzEwMTgsImV4cCI6MjA5NzMwNzAxOH0.DhQaFpQ1Ca-W8Od6jl3KatGai_shXOoc14Fqk7P3lK4';
 // Planejamento usa lojas agregadas: ALTAMIRA = L1+L4, ITAITUBA = L3, SANTAREM = L5.
-const LOJA_TO_PLAN = { L1:'ALTAMIRA', L4:'ALTAMIRA', L3:'ITAITUBA', L5:'SANTAREM' };
+// L6 tem grupo PRÓPRIO no planejamento ('EXPRESS'), não entra no bolo de Santarém.
+const LOJA_TO_PLAN = { L1:'ALTAMIRA', L4:'ALTAMIRA', L3:'ITAITUBA', L5:'SANTAREM', L6:'EXPRESS' };
 // Status que contam como "pedido em andamento" (ainda no pipeline; ENTREGUE/REJEITADO não).
 const PLAN_STATUS_ATIVO = ['ATHILA','APROVADO','ENVIADO','FATURADO'];
 let PEDIDOS_PLAN = [];
@@ -864,7 +870,7 @@ function render() {
   // Tabela mensal: compras por MARCA × LOJA × MÊS em R$
   const meses = ['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
   const fmtRS = n => 'R$ ' + (n||0).toLocaleString('pt-BR', {minimumFractionDigits:2, maximumFractionDigits:2});
-  const lojasFilt = filtroLoja === 'ALL' ? ['L1','L3','L4','L5'] : [filtroLoja];
+  const lojasFilt = filtroLoja === 'ALL' ? LOJAS_ATIVAS() : [filtroLoja];
   let m = `<table>
     <thead><tr>
       <th>Marca</th>
@@ -1025,7 +1031,7 @@ function renderChegadas(filtroLoja) {
   document.getElementById('chegadas-mes-label').textContent =
     `· ${meses[(ch.mes||1)-1]}/${ch.ano||''}`;
   const fmtRS = n => 'R$ ' + (n||0).toLocaleString('pt-BR', {minimumFractionDigits:2, maximumFractionDigits:2});
-  const lojas = filtroLoja === 'ALL' ? ['L1','L3','L4','L5'] : [filtroLoja];
+  const lojas = filtroLoja === 'ALL' ? LOJAS_ATIVAS() : [filtroLoja];
   const fmtData = d => {
     if (!d) return '';
     const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d);
@@ -1105,7 +1111,7 @@ function renderTransferencias(filtroLoja, filtroCurva) {
   const box  = document.getElementById('tabela-transf');
   if (!card || !box) return;
 
-  const PARES = [['L1','L4'], ['L3','L5']];
+  const PARES = [['L1','L4'], ['L3','L5'], ['L5','L6']];   // L6 Express fica em Santarém, ao lado da L5
   const COB_ALVO   = 75;   // 60d giro + 15d lead
   const COB_MIN    = 45;   // destino precisa estar abaixo disso
   const COB_EXCESSO= 120;  // origem precisa estar acima disso (ou vendas=0)
@@ -1120,7 +1126,7 @@ function renderTransferencias(filtroLoja, filtroCurva) {
   // curva por marca (mesma lógica das outras seções)
   function curvaDe(marcaNome) {
     const mu = marcaNome.toUpperCase();
-    const lojasFilt = filtroLoja === 'ALL' ? ['L1','L3','L4','L5'] : [filtroLoja];
+    const lojasFilt = filtroLoja === 'ALL' ? LOJAS_ATIVAS() : [filtroLoja];
     for (const lj of lojasFilt) {
       const cv = (DATA.curva && DATA.curva[lj]) || {};
       if ((cv.S||[]).some(x => x.toUpperCase() === mu)) return 'S';
@@ -1262,7 +1268,7 @@ function exportTransfPDF() {
   const porPar = {};
   TRANSF_ULTIMA.forEach(s => { (porPar[s.origem+' → '+s.destino] = porPar[s.origem+' → '+s.destino] || []).push(s); });
   const dt = new Date().toLocaleString('pt-BR');
-  const NOMES = {L1:'Casa da Beleza Altamira',L3:'Casa da Beleza Itaituba',L4:'MissBeleza Altamira',L5:'MissBeleza Santarém'};
+  const NOMES = {L1:'Casa da Beleza Altamira',L3:'Casa da Beleza Itaituba',L4:'MissBeleza Altamira',L5:'MissBeleza Santarém',L6:'MissBeleza Express'};
 
   let html = `<!doctype html><html><head><meta charset="utf-8"><title>Transferências entre lojas</title>
   <style>
