@@ -232,5 +232,19 @@
   ],
   "Dona Pele": [
     "DONA PELE"
+  ],
+  "Labotrat": [
+    "LABOTRAT"
+  ],
+  "Belkit": [
+    "BELKIT",
+    "NEW HAIR",
+    "PERFECT SKIN"
+  ],
+  "AMMO Beauty": [
+    "\\bAMMO BEAUTY\\b"
+  ],
+  "Magic Color": [
+    "MAGIC MATIZADOR"
   ]
 }

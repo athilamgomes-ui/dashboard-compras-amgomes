@@ -1,7 +1,7 @@
 {
   "_descricao": "Mapeamento Fornecedor (CNPJ ou substring do Nome/RazaoSocial) → Marca no ERP. Usado pela skill quando a descrição dos produtos da NFe NÃO contém o nome da marca (caso da Kamaleão Color: produtos descritos como 'MASCARA PIGMENTANTE FLAMINGO 100ML KC'). EDITÁVEL manualmente — adicionar entradas conforme novos fornecedores apareçam.",
   "_formato": "CNPJ (14 dígitos sem pontuação) → marca | Nome contendo substring → marca",
-  "_ultima_edicao": "2026-12-15b: HL COSMETICOS (CNPJ 45911896, fabricante da Vizzela) = Vizzela, p/ NFs 3736/3737. Executiva Distribuidora (CNPJ 05870616000137) = Hidramais (marca Hydra+, grupo ERP HIDRAMAIS=820). | 2026-12-15: FOCO = Loreal+Itallian+Vizzela+Medicube (grafia correta Vizzela, 2 Z). Medicube=921, Vizzela=1100.",
+  "_ultima_edicao": "2026-12-25: Labotrat (forn LABOTRAT DISTRIBUIDORA, R$50,3k/2026) e Belkit (forn BRK LABORATORIOS, R$41,9k) entraram na curva S; Magic Color (forn VLS COMERCIO ATACADISTA, R$19,0k) e AMMO Beauty (forn EAP, R$15,7k) na curva B. 'Bellkit' corrigido para 'Belkit' no por_cnpj. EAP e Ado sao MULTI-MARCA (EAP=AMMO+Phallebeuty; Ado=BTH+Belkit+Ludurana) -> nao mapear por fornecedor, so por descricao. | 2026-12-15b: HL COSMETICOS (CNPJ 45911896, fabricante da Vizzela) = Vizzela, p/ NFs 3736/3737. Executiva Distribuidora (CNPJ 05870616000137) = Hidramais (marca Hydra+, grupo ERP HIDRAMAIS=820). | 2026-12-15: FOCO = Loreal+Itallian+Vizzela+Medicube (grafia correta Vizzela, 2 Z). Medicube=921, Vizzela=1100.",
   "por_cnpj": {
     "45911896000280": "Vizzela",
     "05870616000137": "Hidramais",
@@ -9,7 +9,7 @@
     "06126316000100": "MultiBag",
     "25249077000120": "Mari Maria",
     "46098775000142": "Damia",
-    "11761463000192": "Bellkit",
+    "11761463000192": "Belkit",
     "01140700000144": "Dermachem",
     "58137453000144": "Face Beautiful",
     "19518725000102": "Felps",
@@ -100,7 +100,10 @@
     "MOTIVO INDUSTRIA": "Lisse",
     "CLESS COMERCIO": "Cless",
     "CHROMA COSMETICOS": "Dona Pele",
-    "VILLE COMERCIO DE COSMETICOS": "Payot"
+    "VILLE COMERCIO DE COSMETICOS": "Payot",
+    "LABOTRAT": "Labotrat",
+    "BRK LABORATORIOS": "Belkit",
+    "VLS COMERCIO ATACADISTA": "Magic Color"
   },
   "_transito_sem_marca_ok": {
     "_descricao": "Fornecedores de REVENDA cujos produtos são genéricos/sem marca rastreada (não precisam mapear). Suas NFes pendentes NÃO devem aparecer no banner 'Trânsito sem marca classificada' do dashboard — mas CONTINUAM contando em chegadas_mes e compras_mensais_rs (são compras reais). Diferente de _ignorar_no_dashboard (que é não-revenda e some de tudo). EDITÁVEL — adicionar quando o usuário disser 'é genérico, não precisa mapear'.",

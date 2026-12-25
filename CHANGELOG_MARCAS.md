@@ -9,6 +9,37 @@ Formato: `## AAAA-MM-DD — <Marca>` + o que mudou em cada arquivo + NF/forneced
 
 <!-- novas entradas abaixo -->
 
+## 2026-12-25 — Labotrat, Belkit (S) + Magic Color, AMMO Beauty (B)
+
+**Motivo:** o relatório de compras 2026 (pedido do Athila) mostrou R$ 176.799 — 8,2% de tudo que o
+grupo comprou no ano — em marcas **fora da curva**, invisíveis no dashboard. Não era erro de
+cadastro: 98,8% já tinham grupo de marca correto no ERP, só não estavam na curva S/A/B. As quatro
+maiores somavam R$ 126,9 mil (72% do bolo). Athila definiu: **Labotrat e Belkit = S; Magic Color e
+AMMO Beauty = B**.
+
+Compras 2026 por marca (notas lançadas): Labotrat R$ 50.339 (forn LABOTRAT DISTRIBUIDORA, 4 NFs,
+4 lojas) · Belkit R$ 41.890 (forn BRK LABORATORIOS 10 NFs + Ado Administradora de Marcas) ·
+Magic Color R$ 18.982 (forn VLS COMERCIO ATACADISTA, 3 NFs) · AMMO Beauty R$ 15.712 (forn EAP
+COMERCIO, multi-marca com Phallebeuty).
+
+| Arquivo | Mudança |
+|---|---|
+| `curva_marcas.json` | Labotrat+Belkit em **S** nas 5 lojas; Magic Color em **B** nas 5; AMMO Beauty em **B** em L1/L4/L5/L6 (não tem grupo na L3 — incluir criaria marca vazia) |
+| `marca_ids.json` | Labotrat=**981** (lido do header do ERP na coleta); chave **`Bellkit` → `Belkit`** (ver armadilha abaixo). Magic Color=861 e AMMO Beauty=855 já existiam e foram confirmados pela coleta |
+| `marca_keywords.json` | Labotrat=`['LABOTRAT']` · Belkit=`['BELKIT','NEW HAIR','PERFECT SKIN']` (só 42% das descrições trazem BELKIT; NEW HAIR e PERFECT SKIN são linhas exclusivas dela, conferido) · AMMO Beauty=`['\bAMMO BEAUTY\b']` (`\bAMMO\b` sozinho colide com YAMÁ) · Magic Color=`['MAGIC MATIZADOR']` (só 16% trazem MAGIC; `MATIZADOR` sozinho aparece em 16 marcas) |
+| `fornecedor_marcas.json` | `por_nome_substring`: LABOTRAT→Labotrat, BRK LABORATORIOS→Belkit, VLS COMERCIO ATACADISTA→Magic Color. `por_cnpj` 11761463000192 corrigido para `Belkit`. **EAP e Ado NÃO mapeados por fornecedor** — são multi-marca (EAP=AMMO+Phallebeuty; Ado=BTH+Belkit+Ludurana), vão só por descrição |
+| `coleta_compras.mjs` (dashboard-equipe) | passou a **guardar o id da marca** que já lia do header `Marca: NOME (id)` e jogava fora (campo `id` no bloco de cada marca, nas 2 passadas e no merge). Evita viagem ao ERP toda vez que uma marca nova precisa de código |
+
+⚠️ **Armadilha `Bellkit` × `BELKIT`:** o grupo no ERP é BELKIT (um L só), mas o `marca_ids.json` e o
+`por_cnpj` tinham `Bellkit`. Com a grafia errada o CNPJ da BRK atribuía a uma marca que não existe
+em `marca_idx` e **o valor sumia em silêncio** — mesma classe de erro do NATHY/Nathydras.
+
+**Verificação:** reconciliação `🔴 curva NÃO refletida: 0` · `⚠️ fora da curva: 0`. As 4 marcas
+aparecem com 19 linhas de sugestão. Achados imediatos: **Belkit L4 em CRÍTICO** (550 un vendidas em
+60 dias, 286 em estoque, 30 dias de cobertura, sugestão 761 un) e **Belkit L6 em 82 dias**. Labotrat
+tem 3.317 un paradas nas 5 lojas com giro baixo (37–83 un/60d) — comprou-se R$ 50 mil no ano sem
+controle de cobertura.
+
 ## 2026-09-28c — Lisse, Cless, Dona Pele e Payot (banner zerado)
 
 **Lisse = 307** (grupo `LISSE PROFISSIONAL`), fabricante **MOTIVO INDUSTRIA** (CNPJ
