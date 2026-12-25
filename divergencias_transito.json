@@ -145,19 +145,7 @@
    "sem_un": 13
   }
  ],
- "fora_curva": [
-  {
-   "loja": "L5",
-   "nf": "22514",
-   "forn": "BRK LABORATORIOS LTDA",
-   "qt": 258,
-   "data": "2026-12-01",
-   "marcas": {
-    "Bellkit": 258
-   },
-   "sem_un": 0
-  }
- ],
+ "fora_curva": [],
  "curva_nao_refletida": [],
  "ok": [
   {
@@ -270,6 +258,17 @@
    "data": "2026-12-15",
    "marcas": {
     "Prohall": 0
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L5",
+   "nf": "22514",
+   "forn": "BRK LABORATORIOS LTDA",
+   "qt": 258,
+   "data": "2026-12-01",
+   "marcas": {
+    "Belkit": 258
    },
    "sem_un": 0
   },
