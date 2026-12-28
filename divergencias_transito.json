@@ -118,15 +118,6 @@
    "sem_un": 2
   },
   {
-   "loja": "L5",
-   "nf": "50255",
-   "forn": "FOCO DISTRIBUICAO E LOGISTICA LTDA",
-   "qt": 43,
-   "data": "2026-12-23",
-   "marcas": {},
-   "sem_un": 43
-  },
-  {
    "loja": "L6",
    "nf": "315",
    "forn": "MISSBELEZA SANTAREM LTDA",
@@ -134,15 +125,6 @@
    "data": "2026-11-17",
    "marcas": {},
    "sem_un": 1
-  },
-  {
-   "loja": "L6",
-   "nf": "384",
-   "forn": "MISSBELEZA SANTAREM LTDA",
-   "qt": 13,
-   "data": "2026-12-22",
-   "marcas": {},
-   "sem_un": 13
   }
  ],
  "fora_curva": [],
@@ -263,17 +245,6 @@
   },
   {
    "loja": "L5",
-   "nf": "22514",
-   "forn": "BRK LABORATORIOS LTDA",
-   "qt": 258,
-   "data": "2026-12-01",
-   "marcas": {
-    "Belkit": 258
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
    "nf": "35921",
    "forn": "EMUNAH COMERCIO DE COSMETICOS E SA",
    "qt": 60,
@@ -327,17 +298,6 @@
     "Beauty Color": 960
    },
    "sem_un": 0
-  },
-  {
-   "loja": "L6",
-   "nf": "387",
-   "forn": "MISSBELEZA SANTAREM LTDA",
-   "qt": 908,
-   "data": "2026-12-24",
-   "marcas": {
-    "Santa Clara": 318
-   },
-   "sem_un": 590
   },
   {
    "loja": "L6",
