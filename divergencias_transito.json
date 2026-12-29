@@ -46,6 +46,15 @@
    "sem_un": 2
   },
   {
+   "loja": "L1",
+   "nf": "10494",
+   "forn": "F. F. FISCHER LTDA",
+   "qt": 11,
+   "data": "2026-12-28",
+   "marcas": {},
+   "sem_un": 11
+  },
+  {
    "loja": "L3",
    "nf": "101",
    "forn": "L F TRINDADE SERVICOS DE REFRIGERA",
@@ -116,15 +125,6 @@
    "data": "2026-12-18",
    "marcas": {},
    "sem_un": 2
-  },
-  {
-   "loja": "L6",
-   "nf": "315",
-   "forn": "MISSBELEZA SANTAREM LTDA",
-   "qt": 1,
-   "data": "2026-11-17",
-   "marcas": {},
-   "sem_un": 1
   }
  ],
  "fora_curva": [],
@@ -139,18 +139,6 @@
    "marcas": {
     "Kiss": 312,
     "Bruna Tavares": 6
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L3",
-   "nf": "31578",
-   "forn": "APICE COSMETICS SA",
-   "qt": 532,
-   "data": "2026-11-30",
-   "marcas": {
-    "Apice": 508,
-    "Mirra": 24
    },
    "sem_un": 0
   },
@@ -245,17 +233,6 @@
   },
   {
    "loja": "L5",
-   "nf": "35921",
-   "forn": "EMUNAH COMERCIO DE COSMETICOS E SA",
-   "qt": 60,
-   "data": "2026-12-07",
-   "marcas": {
-    "Kiss": 2
-   },
-   "sem_un": 58
-  },
-  {
-   "loja": "L5",
    "nf": "45656",
    "forn": "IMBECOR Produtos de Beleza Ltda.",
    "qt": 330,
@@ -285,17 +262,6 @@
    "data": "2026-12-16",
    "marcas": {
     "Lizze": 35
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L5",
-   "nf": "227628",
-   "forn": "LOGIKA DISTRIBUIDORA DE COSMETICOS",
-   "qt": 960,
-   "data": "2026-11-27",
-   "marcas": {
-    "Beauty Color": 960
    },
    "sem_un": 0
   },
