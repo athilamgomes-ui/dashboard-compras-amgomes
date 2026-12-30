@@ -38,6 +38,15 @@
   },
   {
    "loja": "L1",
+   "nf": "5216",
+   "forn": "CAMPEIRO SUPERMERCADO LTDA",
+   "qt": 2,
+   "data": "2026-12-29",
+   "marcas": {},
+   "sem_un": 2
+  },
+  {
+   "loja": "L1",
    "nf": "10133",
    "forn": "F. F. FISCHER LTDA",
    "qt": 2,
@@ -161,17 +170,6 @@
    "data": "2026-12-19",
    "marcas": {
     "Yama": 66
-   },
-   "sem_un": 0
-  },
-  {
-   "loja": "L3",
-   "nf": "207785",
-   "forn": "Network Beauty Fashion Cosmetica L",
-   "qt": 656,
-   "data": "2026-12-17",
-   "marcas": {
-    "Itallian": 656
    },
    "sem_un": 0
   },
