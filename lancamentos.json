@@ -1,5 +1,5 @@
 {
-  "_gerado_em": "2026-12-15",
+  "_gerado_em": "2027-01-01",
   "_descricao": "Lançamentos identificados na web para marcas curva S. Top 3 por marca, foco em produtos virais/sucesso de 2025-2026. Arquivo EDITÁVEL manualmente — adicionar/remover lançamentos conforme aparecerem. Atualizado periodicamente por agente de pesquisa.",
   "_qtd_sugerida_por_loja": 12,
   "_obs_beauty_fair": "Rodada de 15/09/2026 = primeira depois da Beauty Fair 2026 (05-08/09, Expo Center Norte/SP). Renderam lançamento DATADO: Widi Care (PhytoBerry Ultra Hidratante + óleos SALVA, ambos já à venda na loja oficial), Truss (ampliação da Nutri Infusion com Lipidic Hair Mask e Night Spa; Frizz Zero relançado) e Santa Clara (primeiro achado em 5 rodadas: mini escova, pincel de cerdas duplas e necessaires). Marco Boni NÃO trouxe lançamento datado à feira — as escovas Disney citadas em cobertura de feira são de 2024. Itallian, CBB, Nátum, Hair Extrattus, Beauty Color, ProBelle e Yamá não apareceram em nenhuma cobertura da feira.",
@@ -144,15 +144,7 @@
         "descoberto_em": "2026-07-15",
         "fonte": "site_oficial",
         "url": "https://www.natumcosmeticos.com.br/linhas/perfect-curls",
-        "obs": "Reconfirmada em 15/09/2026: 8 itens seguem com selo 'Lançamento' na página da linha — Shampoo Cachos R$ 78,50, Condicionador R$ 72,50, Creme Multifunção R$ 83,90, Mousse Cachos R$ 84,90, Geleia Ativadora R$ 77,90, Ativador de Cachos R$ 80,99 e os kits Curls Ondulado (R$ 309,89) e Curls Crespos (R$ 315,80). O Gel Perfect Curls também aparece em 'Nossos Queridinhos' — giro real, não só novidade."
-      },
-      {
-        "nome": "Body & Hair Splash - LumiSpa Romantic 200ml",
-        "categoria": "body splash/perfume capilar",
-        "descoberto_em": "2026-07-15",
-        "fonte": "site_oficial",
-        "url": "https://natumcosmeticos.commercesuite.com.br/lancamentos",
-        "obs": "Segue à venda na loja oficial Nátum (R$ 95,90) em 15/12/2026, mas não apareceu mais na página de LANÇAMENTOS, hoje ocupada pela linha Perfect Curls. Candidato a sair na próxima rodada. Extensão da linha LumiSpa."
+        "obs": "Reconfirmada em 01/01/2027: a página de Lançamentos da loja oficial segue ocupada só pela linha — Shampoo Cachos Zero Sulfato 300ml R$ 78,50, Condicionador R$ 72,50, Mousse R$ 84,90, Geleia Ativadora Leve Fixação R$ 77,90 e Ativador de Cachos Cacheados R$ 80,99 com selo 'Lançamento'; a Máscara Ultra Nutritiva 300g também tem o selo, mas está esgotada. Na mesma página: Óleo Nutritivo 60ml, Manteiga Capilar 500g, Day After e Geleia Alta Fixação. REMOVIDO nesta rodada: Body & Hair Splash LumiSpa Romantic — fora da página de Lançamentos há duas rodadas."
       }
     ],
     "Hair Extrattus": [
@@ -193,20 +185,12 @@
     ],
     "ProBelle": [
       {
-        "nome": "Lumino Max",
-        "categoria": "linha capilar (anti ressecamento/crescimento/volume)",
-        "descoberto_em": "2026-08-01",
-        "fonte": "site_oficial",
-        "url": "https://loja.probelle.com.br/home-care/lumino-max",
-        "obs": "Em 15/12/2026 já não está na seção de lançamentos da home oficial, mas segue à venda na loja da marca: Leave-in 250ml (R$ 35,43), Soro Corretor 100ml (R$ 56,00) e Máscara 400ml (R$ 55,00); o kit da linha completa está esgotado. Candidato a sair na próxima rodada."
-      },
-      {
         "nome": "Acidificante Capilar SOS",
         "categoria": "tratamento acidificante",
         "descoberto_em": "2026-05-28",
         "fonte": "site_oficial",
         "url": "https://probelle.com.br/sos-acidificante-o-resgate-que-seu-cabelo-clama/",
-        "obs": "Segue listado nos lançamentos da home oficial em 15/09/2026. Resgate instantâneo de brilho; equilibra pH e sela cutículas."
+        "obs": "Segue na seção LANÇAMENTOS da home oficial em 01/01/2027 (Acidificante Capilar 400ml). Resgate instantâneo de brilho; equilibra pH e sela cutículas. REMOVIDO nesta rodada: Lumino Max — fora da vitrine de lançamentos há duas rodadas (segue à venda na loja da marca, como item de catálogo)."
       },
       {
         "nome": "Force Ultra",
@@ -214,7 +198,7 @@
         "descoberto_em": "2026-05-28",
         "fonte": "site_oficial",
         "url": "https://probelle.com.br/en/product/nutritive-repair-120ml-force-ultra/",
-        "obs": "Segue nos lançamentos da home oficial em 15/09/2026. Protetor térmico Nutritive Repair 120ml com silicones de alta tecnologia e filtro solar. Avaliados e NÃO incluídos: Age Ultra e Super Óleos (linhas de catálogo antigas na mesma vitrine) e o skincare da marca (água micelar, esfoliantes, sabonete facial, hidratante corporal) — fora do nosso mix."
+        "obs": "Segue na seção LANÇAMENTOS da home oficial em 01/01/2027 (Nutritive Repair 120ml Force Ultra). Protetor térmico com silicones de alta tecnologia e filtro solar. Avaliados e NÃO incluídos: Máscara Age Ultra 300g (linha de catálogo antiga na mesma vitrine) e Água Micelar Vitamina C (skincare, fora do nosso mix)."
       }
     ],
     "Yama": [
@@ -248,5 +232,6 @@
   "_obs_rodada_2026_11_15": "Rodada de 15/11/2026: buscas nas 11 marcas não trouxeram nenhum lançamento NOVO datado desde 01/10. Listas mantidas sem alteração (sem reconfirmação nas páginas oficiais nesta rodada). Widi Care: só PhytoBerry/Jubinha/programa WidiLovers Creators nas buscas. Truss: apenas campanhas/manifesto/novo diretor criativo (jul/2026), sem linha nova. Santa Clara: escovas seco/molhado, Raízes e Santa Clarinha seguem em pré-lançamento, sem data de chegada ao varejo. Marco Boni: só entrevista de jun/2026 (45 anos) prometendo novidades sem detalhar. Itallian, CBB, Nátum, Hair Extrattus, Beauty Color, ProBelle e Yamá sem resultado datado.",
   "_obs_rodada_2026_12_01": "Rodada de 01/12/2026: buscas nas 11 marcas não trouxeram nenhum lançamento NOVO datado desde 15/11. Listas mantidas sem alteração. Widi Care: só PhytoBerry/Jubinha/Curvas Mágicas. Truss: só campanhas e diretor criativo (jul/2026). Santa Clara: escovas seco/molhado e Santa Clarinha seguem em pré-lançamento. Marco Boni: só linhas Disney sem data e entrevista de jun/2026. Itallian, Yamá, CBB, Nátum, Hair Extrattus, Beauty Color e ProBelle sem resultado datado.",
   "_obs_rodada_2026_12_03": "Rodada de 03/12/2026: buscas (Truss, Widi Care, Santa Clara, Marco Boni, Itallian, Yamá, Nátum, ProBelle) não trouxeram nenhum lançamento NOVO datado desde 01/12. Listas mantidas sem alteração. Truss: só diretor criativo e renovação Marina Ruy Barbosa. Widi Care: só PhytoBerry/Jubinha/Curvas Mágicas. Santa Clara: escovas seco/molhado e Santa Clarinha seguem em pré-lançamento. Demais marcas sem resultado datado; CBB, Hair Extrattus e Beauty Color não reconfirmadas nesta rodada.",
-  "_obs_rodada_2026_12_15": "Rodada de 15/12/2026: 1 entrada — Widi Care Juba Tranças (saiu de 'em observação', já à venda); saíram os cremes de pentear PhytoManga por curvatura (sem selo NOVO). Reconfirmados em página oficial: Widi Care (PhytoBerry e óleos Salva), Nátum (Perfect Curls), Hair Extrattus (os 3 itens, na coleção Lançamentos; preços atuais maiores que os citados em set/2026), ProBelle (Acidificante SOS e Force Ultra), Beauty Color (Milagre Anti-Danos, post de 09/04/2026). Truss: site oficial fora do ar na leitura, itens mantidos sem reconfirmação. Avaliada e NÃO incluída: linha Unique Blond — Máscara Reconstrutora 250ml (R$ 239,99) e Óleo Elixir 50ml (R$ 149,99) são de revenda, mas não há data de lançamento confirmada; o Reconstrutor Capilar Imediato Unique Blond (A Gazeta, 03/12/2026) é de uso exclusivamente profissional. Santa Clara: escovas seco/molhado, Raízes e Santa Clarinha seguem sem chegada ao varejo confirmada. Marco Boni, Itallian e Yamá: sites lidos, nenhum produto com selo de lançamento. CBB: sem resultado. Itens dessas marcas mantidos."
+  "_obs_rodada_2026_12_15": "Rodada de 15/12/2026: 1 entrada — Widi Care Juba Tranças (saiu de 'em observação', já à venda); saíram os cremes de pentear PhytoManga por curvatura (sem selo NOVO). Reconfirmados em página oficial: Widi Care (PhytoBerry e óleos Salva), Nátum (Perfect Curls), Hair Extrattus (os 3 itens, na coleção Lançamentos; preços atuais maiores que os citados em set/2026), ProBelle (Acidificante SOS e Force Ultra), Beauty Color (Milagre Anti-Danos, post de 09/04/2026). Truss: site oficial fora do ar na leitura, itens mantidos sem reconfirmação. Avaliada e NÃO incluída: linha Unique Blond — Máscara Reconstrutora 250ml (R$ 239,99) e Óleo Elixir 50ml (R$ 149,99) são de revenda, mas não há data de lançamento confirmada; o Reconstrutor Capilar Imediato Unique Blond (A Gazeta, 03/12/2026) é de uso exclusivamente profissional. Santa Clara: escovas seco/molhado, Raízes e Santa Clarinha seguem sem chegada ao varejo confirmada. Marco Boni, Itallian e Yamá: sites lidos, nenhum produto com selo de lançamento. CBB: sem resultado. Itens dessas marcas mantidos.",
+  "_obs_rodada_2027_01_01": "Rodada de 01/01/2027: nenhum lançamento NOVO datado em nenhuma das 11 marcas desde 15/12/2026. 2 saídas, ambas sinalizadas como 'candidato a sair' na rodada anterior: Nátum Body & Hair Splash LumiSpa Romantic e ProBelle Lumino Max (fora das vitrines oficiais de lançamento há duas rodadas). Reconfirmados em página oficial: Widi Care (PhytoBerry, óleos Salva e Juba Tranças, os 12 itens com selo NOVO e mesmos preços), Nátum (Perfect Curls), ProBelle (Acidificante e Force Ultra na seção Lançamentos da home) e Beauty Color (Milagre Anti-Danos de 09/04/2026 segue o único post de lançamento; os posts mais novos, até 14/12/2026, são só dicas). Sem reconfirmação: Truss (site oficial devolveu HTTP 403) e Hair Extrattus (coleção de lançamentos devolveu HTTP 429) — itens mantidos. Marco Boni, Itallian e Yamá: sites lidos, nenhum produto com selo de lançamento; itens mantidos. A Gazeta, lançamentos de dezembro: só o Reconstrutor Capilar Imediato Unique Blond da Truss, de uso profissional, já avaliado e não incluído. Santa Clara: escovas seco/molhado, Raízes e Santa Clarinha seguem sem chegada ao varejo confirmada. CBB: sem resultado. Ano novo: o critério 'lançados em 2025 ou 2026' do prompt do agente precisa passar a aceitar 2027."
 }
