@@ -172,3 +172,8 @@ sugestao      = max(0, estoque_alvo − estoque_total)
 ## Virada 2027 (02/01/2027)
 - Janela móvel de 12 meses em coleta_compras.mjs, build_dashboard.py, reconcilia_transito.py; colunas mensais seguem `periodo.compra_ini`.
 - `atualizar_compras.sh` publica só os dados: mudança de HTML/código precisa de commit e push à mão.
+
+## Topo de Compras (aprovado 02/01/2027)
+- `renderTopoCompras()` e `#topoCompras` em dashboard_compras.html (estático; o build não regrava o HTML).
+- Mostra o grupo inteiro (ignora filtros): marcas S liberadas para pedido, transferências e sobra parada na loja.
+- Cards começam recolhidos; quem abrir fica aberto (localStorage).
