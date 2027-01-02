@@ -179,6 +179,16 @@
 <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
 </head>
 <body>
+<nav id="menuGrupo" aria-label="Painéis do grupo">
+  <b>A.M. Gomes</b>
+  <a href="https://athilamgomes-ui.github.io/dashboard-equipe/index.html">Início</a>
+  <a href="https://athilamgomes-ui.github.io/dashboard-equipe/dashboard_amgomes.html">Vendas</a>
+  <a class="on" href="dashboard_compras.html">Compras</a>
+  <a href="https://athilamgomes-ui.github.io/financeiro-amgomes/">Financeiro</a>
+  <a href="https://athilamgomes-ui.github.io/dashboard-equipe/conferencia_caixa.html">Caixa</a>
+  <a href="https://athilamgomes-ui.github.io/dashboard-equipe/dashboard_estoque.html">Estoque</a>
+  <a href="https://athilamgomes-ui.github.io/dashboard-equipe/dashboard_premiacao.html">Premiação</a>
+</nav>
   <div class="page-header">
     <div>
       <h1>📦 Dashboard de Compras</h1>
@@ -190,21 +200,53 @@
   #transito-nao-classificado{max-height:260px;overflow:auto;max-width:100%;margin-bottom:12px}
   /* tabela larga rola dentro do card, não a página */
   #tabela-transf,#tabela-sugestoes,#tabela-mensal,#chegadas-conteudo,#alertas-s-conteudo,#encalhe-conteudo{overflow-x:auto;max-width:100%}
-  #topoCompras{display:grid;gap:10px;margin:0 0 16px;grid-template-columns:minmax(0,1fr)}
-  @media(min-width:900px){#topoCompras{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}#topoCompras .tc-full{grid-column:1/-1}}
-  #topoCompras .tc-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:16px;font-weight:700}
-  #topoCompras .tc-selo{font-size:12px;font-weight:600;border-radius:8px;padding:3px 8px;background:#dcfce7;color:#166534}
+  body{padding-left:224px !important}
+  #menuGrupo{position:fixed;left:0;top:0;bottom:0;width:200px;background:#fff;border-right:1px solid var(--border);padding:16px 10px;display:flex;flex-direction:column;gap:2px;font-size:14px;z-index:50}
+  #menuGrupo b{padding:0 10px 12px}
+  #menuGrupo a{padding:8px 10px;border-radius:8px;color:#0f172a;text-decoration:none;white-space:nowrap}
+  #menuGrupo a.on{background:#eef2ff;color:#4f46e5;font-weight:600}
+  #abas{display:flex;gap:4px;overflow-x:auto;margin-bottom:14px}
+  #abas button,#topoCompras .seg button{border:1px solid var(--border);background:#fff;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;border-radius:8px;white-space:nowrap}
+  #abas button.on,#topoCompras .seg button.on{background:#4f46e5;border-color:#4f46e5;color:#fff}
+  .vista{display:none}.vista.on{display:block}
+  #topoCompras .head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  #topoCompras h2{font-size:18px;margin:0}
+  #topoCompras .mut{color:var(--muted);font-size:12px}
+  #topoCompras .tc-selo{font-weight:600;border-radius:8px;padding:2px 8px;background:#dcfce7;color:#166534}
   #topoCompras .tc-selo.velho{background:#fee2e2;color:#991b1b}
-  #topoCompras .tc-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-  #topoCompras .tc-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px;font-size:13px}
-  #topoCompras .tc-kpis .tc-card{padding:10px}
-  #topoCompras .tc-num{font-size:22px;font-weight:700}
-  #topoCompras .tc-mut{color:var(--muted);font-size:12px}
-  #topoCompras .tc-lin{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--border)}
-  #topoCompras .tc-tag{border-radius:8px;padding:1px 6px;font-size:11px;font-weight:600;background:#fee2e2;color:#991b1b}
-  #topoCompras .tc-tag.am{background:#fef3c7;color:#92400e}
-  #topoCompras .tc-tag.ok{background:#e2e8f0;color:#334155}
-  #topoCompras button{background:none;border:0;border-top:1px solid var(--border);width:100%;padding:9px 0 0;color:#2563eb;font:inherit;cursor:pointer}
+  #topoCompras .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+  #topoCompras .cx{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px;min-width:0;font-size:14px}
+  #topoCompras .num{font-size:24px;font-weight:700}
+  #topoCompras .grade{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start}
+  @media(min-width:1250px){#topoCompras .grade{grid-template-columns:minmax(0,1fr) 340px}}
+  #topoCompras table{width:100%;border-collapse:collapse}
+  #topoCompras th{font-weight:500;color:var(--muted);font-size:12px;text-align:right;padding:4px 6px;background:none;position:static}
+  #topoCompras td{padding:10px 6px;border-bottom:0;border-top:1px solid var(--border);text-align:right;white-space:nowrap}
+  #topoCompras th:first-child,#topoCompras td:first-child{text-align:left}
+  #topoCompras tbody tr{cursor:pointer}#topoCompras tbody tr:hover,#topoCompras tbody tr.on{background:#eef2ff}
+  #topoCompras .nm{background:none;border:0;font:inherit;color:inherit;cursor:pointer;padding:0;font-weight:600}
+  #topoCompras .bar{position:relative;height:9px;background:#e2e8f0;border-radius:5px;min-width:110px}
+  #topoCompras .bar i{display:block;height:9px;border-radius:5px}
+  #topoCompras .bar s{position:absolute;top:-3px;width:2px;height:15px;background:#0f172a}
+  #topoCompras .bad{color:#dc2626;font-weight:600}
+  #topoCompras .mais{background:none;border:0;border-top:1px solid var(--border);width:100%;padding:9px 0 0;color:#2563eb;font:inherit;cursor:pointer}
+  #topoCompras .tit{font-size:16px}
+  #topoCompras .sec{margin-top:14px;font-weight:600}
+  #topoCompras .lin{display:flex;justify-content:space-between;gap:8px;padding:5px 0;font-size:13px;border-top:1px solid var(--border)}
+  #topoCompras .item{margin-top:8px}
+  #topoCompras .acoes{display:flex;gap:6px;margin-top:4px}
+  #topoCompras .acoes button{border:1px solid var(--border);background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:12px;cursor:pointer}
+  @media(max-width:760px){
+    body{padding-left:10px !important}
+    #menuGrupo{position:static;width:auto;flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--border);padding:8px;margin-bottom:10px}
+    #menuGrupo b{display:none}
+    #topoCompras .kpis{gap:6px}#topoCompras .kpis .cx{padding:10px}#topoCompras .num{font-size:18px}
+    #topoCompras .tw{overflow-x:auto}
+    #topoCompras td,#topoCompras th{padding-left:3px;padding-right:3px;font-size:12px}
+    #topoCompras table.marca th:nth-child(2),#topoCompras table.marca td:nth-child(2),#topoCompras table.marca th:nth-child(5),#topoCompras table.marca td:nth-child(5),#topoCompras table.marca th:nth-child(6),#topoCompras table.marca td:nth-child(6){display:none}
+    #topoCompras table.loja th:nth-child(5),#topoCompras table.loja td:nth-child(5),#topoCompras table.loja th:nth-child(6),#topoCompras table.loja td:nth-child(6){display:none}
+    #topoCompras td{white-space:normal}
+  }
   </style>
   <div id="topoCompras"></div>
 
@@ -349,54 +391,118 @@ function recolherTodos() {
   document.querySelectorAll('.card[id]').forEach(c => { c.classList.add('collapsed'); try { localStorage.setItem('card-collapsed-' + c.id, '1'); } catch(e) {} });
 }
 
-// ─── TOPO DE COMPRAS (aprovado 02/01/2027) — grupo inteiro, não muda com os filtros ───
-function abrirCard(id) {
-  const c = document.getElementById(id); if (!c) return;
-  c.classList.remove('collapsed');
-  try { localStorage.setItem('card-collapsed-' + id, '0'); } catch (e) {}
-  c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+// ─── VISÃO GERAL + ABAS (aprovado 02/01/2027) — grupo inteiro, não muda com os filtros ───
+const ABA_DO_CARD = { 'card-sugestoes': 'sug', 'card-transf': 'transf', 'card-chegadas': 'cheg', 'card-mensal': 'mes', 'card-alertas-s': 'alertas', 'card-encalhe': 'alertas' };
+function abrirAba(id) {
+  document.querySelectorAll('.vista').forEach(v => v.classList.toggle('on', v.dataset.v === id));
+  document.querySelectorAll('#abas button').forEach(b => b.classList.toggle('on', b.dataset.v === id));
+  const barra = document.querySelector('.toolbar'); if (barra) barra.style.display = id === 'geral' ? 'none' : '';
+  document.querySelectorAll('.vista.on .card[id]').forEach(c => c.classList.remove('collapsed'));
+  if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
 }
+function abrirCard(id) {
+  abrirAba(ABA_DO_CARD[id] || 'geral');
+  const c = document.getElementById(id); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+function montarAbas() {
+  if (document.getElementById('abas')) return;
+  const $ = id => document.getElementById(id);
+  const abas = [['geral','Visão geral'],['sug','Sugestões'],['transf','Transferências'],['cheg','Chegadas'],['mes','Mês a mês'],['alertas','Alertas e encalhe'],['resumo','Resumo e avisos']];
+  const barra = document.createElement('div'); barra.id = 'abas';
+  const topo = $('topoCompras'), filtros = document.querySelector('.toolbar');
+  topo.parentNode.insertBefore(barra, topo);
+  barra.after(filtros);
+  let ref = filtros;
+  const conteudo = { geral: [topo], sug: [$('card-sugestoes')], transf: [$('card-transf')], cheg: [$('card-chegadas')], mes: [$('card-mensal')],
+    alertas: [$('card-alertas-s'), $('card-encalhe')], resumo: [$('kpis'), $('card-diff'), $('transito-nao-classificado')] };
+  abas.forEach(([id, nome]) => {
+    const b = document.createElement('button'); b.textContent = nome; b.dataset.v = id; b.onclick = () => abrirAba(id); barra.appendChild(b);
+    const v = document.createElement('div'); v.className = 'vista'; v.dataset.v = id; v.append(...conteudo[id]); ref.after(v); ref = v;
+  });
+  abrirAba(conteudo[location.hash.slice(1)] ? location.hash.slice(1) : 'geral');
+}
+
+let VG = null; // dados da visão geral (retrato do grupo, calculado na carga)
 function renderTopoCompras() {
   const el = document.getElementById('topoCompras');
   if (!el || !DATA || !DATA.sugestoes) return;
+  const S = DATA.sugestoes;
+  const pedir = S.filter(s => s.curva === 'S' && s.sugestao_compra > 0 && janelaPedido(s.marca, s.loja, s.curva).liberado && !temPedidoEmAndamento(s.marca, s.loja));
+  const pares = {};
+  TRANSF_ULTIMA.forEach(t => { const k = t.marca + '|' + t.origem + '|' + t.destino; (pares[k] || (pares[k] = { marca: t.marca, origem: t.origem, destino: t.destino, qtd: 0 })).qtd += t.qtd; });
+  VG = { modo: VG ? VG.modo : 'marca', sel: null, tudo: false, pedir, transf: Object.values(pares) };
+  montarAbas();
+  desenharGeral();
+}
+function desenharGeral() {
+  const el = document.getElementById('topoCompras');
   const S = DATA.sugestoes, n = v => Math.round(v).toLocaleString('pt-BR');
-  const marcas = {};
-  S.filter(s => s.curva === 'S' && s.sugestao_compra > 0 && janelaPedido(s.marca, s.loja, s.curva).liberado && !temPedidoEmAndamento(s.marca, s.loja))
-   .forEach(s => {
-     const g = marcas[s.marca] || (marcas[s.marca] = { marca: s.marca, un: 0, lojas: [], cob: Infinity });
-     g.un += s.sugestao_compra; g.lojas.push(s.loja); g.cob = Math.min(g.cob, s.cobertura_dias);
-   });
-  const lista = Object.values(marcas).sort((a, b) => a.cob - b.cob || b.un - a.un);
-  const sobra = S.filter(s => ['EXCESSO','MORTO'].includes(statusDe(s)))
-    .reduce((a, s) => a + ((s.excesso_loja_un != null ? s.excesso_loja_un : s.excesso_un) || 0), 0);
-  // render() preenche TRANSF_ULTIMA; no carregamento os filtros estão em "Todas"
-  const tUn = TRANSF_ULTIMA.reduce((a, t) => a + t.qtd, 0), tMarcas = new Set(TRANSF_ULTIMA.map(t => t.marca)).size;
+  const cobTxt = c => c <= 0 ? '<span class="bad">zerada</span>' : fmtCobertura(c);
+  const barraCob = c => '<div class="bar"><i style="width:' + Math.max(0, Math.min(100, c / 90 * 100)) + '%;background:' + (c < 60 ? '#dc2626' : c < 90 ? '#d97706' : '#059669') + '"></i><s style="left:' + (75 / 90 * 100) + '%"></s></div>';
+  const sobraDe = arr => arr.filter(s => ['EXCESSO','MORTO'].includes(statusDe(s))).reduce((a, s) => a + ((s.excesso_loja_un != null ? s.excesso_loja_un : s.excesso_un) || 0), 0);
 
+  const porMarca = {};
+  VG.pedir.forEach(s => {
+    const g = porMarca[s.marca] || (porMarca[s.marca] = { k: s.marca, un: 0, cob: Infinity, lojas: [], transito: 0 });
+    g.un += s.sugestao_compra; g.cob = Math.min(g.cob, s.cobertura_dias); g.lojas.push(s.loja); g.transito += s.transito || 0;
+  });
+  const marcas = Object.values(porMarca).sort((a, b) => a.cob - b.cob || b.un - a.un);
+  const lojas = LOJAS_ATIVAS().map(l => {
+    const p = VG.pedir.filter(s => s.loja === l);
+    return { k: l, marcas: p.length, un: p.reduce((a, s) => a + s.sugestao_compra, 0), crit: S.filter(s => s.loja === l && statusDe(s) === 'CRIT').length,
+      sobra: sobraDe(S.filter(s => s.loja === l)), recebe: VG.transf.filter(t => t.destino === l).reduce((a, t) => a + t.qtd, 0) };
+  }).sort((a, b) => b.un - a.un);
+  const lista = VG.modo === 'marca' ? marcas : lojas;
+  if (!lista.some(x => x.k === VG.sel)) VG.sel = lista.length ? lista[0].k : null;
+
+  const tUn = VG.transf.reduce((a, t) => a + t.qtd, 0);
   const g = String(DATA.gerado_em || '').match(/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/);
   const velho = g && (Date.now() - new Date(+g[1], g[2] - 1, +g[3], +g[4], +g[5])) / 36e5 > 48;  // só o selo; a hora exibida é a da coleta
   const selo = g ? (velho ? 'atrasado · ' : '') + 'coletado ' + g[3] + '/' + g[2] + ', ' + g[4] + 'h' + g[5] : 'sem data de coleta';
+  const kpi = (t, v, s) => '<div class="cx"><div class="mut">' + t + '</div><div class="num">' + v + '</div><div class="mut">' + s + '</div></div>';
+  const linha = (k, nome, cels) => '<tr data-k="' + k + '" class="' + (k === VG.sel ? 'on' : '') + '"><td><button class="nm" aria-pressed="' + (k === VG.sel) + '">' + nome + '</button></td>' + cels + '</tr>';
 
-  const linha = m => {
-    const tag = m.cob <= 0 ? ['', 'zerada'] : [m.cob < 60 ? '' : (m.cob < 90 ? 'am' : 'ok'), n(m.cob) + ' dias'];
-    return '<div class="tc-lin"><div>' + m.marca + ' <span class="tc-tag ' + tag[0] + '">' + tag[1] + '</span><div class="tc-mut">'
-      + [...new Set(m.lojas)].sort().join(', ') + '</div></div><b>' + n(m.un) + '</b></div>';
-  };
-  const kpi = (t, v, sub) => '<div class="tc-card"><div class="tc-mut">' + t + '</div><div class="tc-num">' + v + '</div><div class="tc-mut">' + sub + '</div></div>';
+  let cab, corpo, nota;
+  if (VG.modo === 'marca') {
+    const vis = VG.tudo ? lista : lista.slice(0, 10);
+    cab = '<tr><th>Marca</th><th style="text-align:left">Cobertura mais baixa</th><th></th><th>Comprar (un)</th><th>A caminho</th><th>Lojas</th></tr>';
+    corpo = vis.map(m => linha(m.k, m.k, '<td>' + barraCob(m.cob) + '</td><td>' + cobTxt(m.cob) + '</td><td><b>' + n(m.un) + '</b></td><td>' + n(m.transito) + '</td><td>' + [...new Set(m.lojas)].sort().join(' ') + '</td>')).join('');
+    nota = 'Marcas curva S liberadas para pedido, da mais urgente para a menos. O risco na barra é a meta de 75 dias de estoque.';
+  } else {
+    cab = '<tr><th>Loja</th><th>Marcas a pedir</th><th>Críticas</th><th>Comprar (un)</th><th>Pode receber</th><th>Sobrando</th></tr>';
+    corpo = lojas.map(l => linha(l.k, NOMES_LOJA[l.k] || l.k, '<td>' + l.marcas + '</td><td>' + l.crit + '</td><td><b>' + n(l.un) + '</b></td><td>' + n(l.recebe) + '</td><td>' + n(l.sobra) + '</td>')).join('');
+    nota = '“Críticas” conta as curvas S, A e B com menos de 60 dias. “Pode receber” são peças que outra loja tem sobrando.';
+  }
 
-  el.innerHTML = '<div class="tc-head tc-full"><span>Compras do grupo</span><span class="tc-selo' + (velho ? ' velho' : '') + '">' + selo + '</span></div>'
-    + '<div class="tc-kpis tc-full">' + kpi('Pedir agora', lista.length, 'marcas S') + kpi('Transferir', n(tUn), 'peças') + kpi('Sobrando', n(sobra), 'peças paradas') + '</div>'
-    + '<div class="tc-card"><div style="display:flex;justify-content:space-between;padding-bottom:6px"><b>Pedir agora, por urgência</b><span class="tc-mut">peças</span></div>'
-    + (lista.slice(0, 5).map(linha).join('') || '<div class="tc-lin">Nenhuma marca liberada para pedido agora.</div>')
-    + (lista.length > 5 ? '<div id="tc-resto" hidden>' + lista.slice(5).map(linha).join('') + '</div><button id="tc-mais">Ver as outras ' + (lista.length - 5) + ' marcas</button>' : '')
-    + '<button onclick="abrirCard(\'card-sugestoes\')">Abrir sugestões por loja e produto</button></div>'
-    + '<div class="tc-card"><b>Antes de pedir, veja transferências</b><div class="tc-mut" style="margin-bottom:10px">' + n(tUn) + ' peças podem sair de onde sobra para onde falta, em ' + tMarcas + ' marcas.</div>'
-    + '<button onclick="abrirCard(\'card-transf\')">Abrir por par de lojas</button></div>';
+  el.innerHTML = '<div class="head"><div><h2>O que comprar agora</h2><div class="mut"><span class="tc-selo' + (velho ? ' velho' : '') + '">' + selo + '</span></div></div>'
+    + '<div class="seg"><button data-m="marca" class="' + (VG.modo === 'marca' ? 'on' : '') + '">Por marca</button> <button data-m="loja" class="' + (VG.modo === 'loja' ? 'on' : '') + '">Por loja</button></div></div>'
+    + '<div class="kpis">' + kpi('Pedir agora', marcas.length, 'marcas S') + kpi('Transferir antes', n(tUn), 'peças entre lojas') + kpi('Sobrando', n(sobraDe(S)), 'peças paradas') + '</div>'
+    + '<div class="grade"><div class="cx"><div class="tw"><table class="' + VG.modo + '"><thead>' + cab + '</thead><tbody>' + (corpo || '<tr><td colspan="6">Nada liberado para pedido agora.</td></tr>') + '</tbody></table></div>'
+    + (VG.modo === 'marca' && marcas.length > 10 ? '<button class="mais">' + (VG.tudo ? 'Mostrar só as 10 primeiras' : 'Ver as outras ' + (marcas.length - 10) + ' marcas') + '</button>' : '')
+    + '<div class="mut" style="margin-top:8px">' + nota + '</div></div><aside class="cx" aria-live="polite">' + detalheGeral(n, cobTxt) + '</aside></div>';
 
-  const mais = document.getElementById('tc-mais');
-  if (mais) mais.onclick = () => {
-    const r = document.getElementById('tc-resto'); r.hidden = !r.hidden;
-    mais.textContent = r.hidden ? 'Ver as outras ' + (lista.length - 5) + ' marcas' : 'Mostrar menos';
-  };
+  el.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { VG.modo = b.dataset.m; VG.sel = null; desenharGeral(); });
+  el.querySelectorAll('tr[data-k]').forEach(r => r.onclick = () => { VG.sel = r.dataset.k; desenharGeral(); if (innerWidth < 1250) el.querySelector('aside').scrollIntoView({ behavior: 'smooth' }); });
+  const mais = el.querySelector('.mais'); if (mais) mais.onclick = () => { VG.tudo = !VG.tudo; desenharGeral(); };
+  el.querySelectorAll('[data-ped]').forEach(b => b.onclick = () => (b.dataset.f === 'x' ? gerarPedidoXLSX : gerarPedidoPDF)(b.dataset.ped.split('|')[0], b.dataset.ped.split('|')[1]));
+}
+function detalheGeral(n, cobTxt) {
+  if (!VG.sel) return '<div class="mut">Selecione uma linha.</div>';
+  const botoes = s => '<div class="acoes"><button data-f="x" data-ped="' + s.loja + '|' + s.marca + '">Excel</button><button data-f="p" data-ped="' + s.loja + '|' + s.marca + '">PDF</button></div>';
+  const bloco = (titulo, s) => '<div class="item"><div class="lin"><b>' + titulo + '</b><b>' + n(s.sugestao_compra) + ' un</b></div>'
+    + '<div class="mut">estoque ' + n(s.saldo_atual) + (s.saldo_efetivo < s.saldo_atual ? ' (no cálculo: ' + n(s.saldo_efetivo) + ')' : '') + ' · vendeu ' + n(s.venda_60d) + ' em 60d · cobertura ' + cobTxt(s.cobertura_dias) + '</div>' + botoes(s) + '</div>';
+  if (VG.modo === 'marca') {
+    const itens = VG.pedir.filter(s => s.marca === VG.sel).sort((a, b) => a.cobertura_dias - b.cobertura_dias);
+    const tr = VG.transf.filter(t => t.marca === VG.sel).sort((a, b) => b.qtd - a.qtd);
+    return '<b class="tit">' + VG.sel + '</b>' + itens.map(s => bloco(NOMES_LOJA[s.loja] || s.loja, s)).join('')
+      + '<div class="sec">Antes de pedir: transferências</div>' + (tr.length ? tr.map(t => '<div class="lin"><span>' + t.origem + ' → ' + t.destino + '</span><b>' + n(t.qtd) + ' un</b></div>').join('') : '<div class="mut">Nenhuma loja com sobra desta marca.</div>');
+  }
+  const itens = VG.pedir.filter(s => s.loja === VG.sel).sort((a, b) => a.cobertura_dias - b.cobertura_dias);
+  const tr = VG.transf.filter(t => t.destino === VG.sel).sort((a, b) => b.qtd - a.qtd);
+  return '<b class="tit">' + (NOMES_LOJA[VG.sel] || VG.sel) + '</b><div class="sec">Pode receber de outra loja</div>'
+    + (tr.slice(0, 5).map(t => '<div class="lin"><span>' + t.marca + ' · de ' + t.origem + '</span><b>' + n(t.qtd) + ' un</b></div>').join('') || '<div class="mut">Nada a receber.</div>')
+    + (tr.length > 5 ? '<div class="mut">e mais ' + (tr.length - 5) + ' na aba Transferências</div>' : '')
+    + '<div class="sec">Pedir ao fornecedor</div>' + (itens.map(s => bloco(s.marca, s)).join('') || '<div class="mut">Nada liberado.</div>');
 }
 
 // Faixas de cobertura. Espelham FAIXAS em build_dashboard.py — o campo s.status já vem

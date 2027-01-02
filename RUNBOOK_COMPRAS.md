@@ -177,3 +177,10 @@ sugestao      = max(0, estoque_alvo − estoque_total)
 - `renderTopoCompras()` e `#topoCompras` em dashboard_compras.html (estático; o build não regrava o HTML).
 - Mostra o grupo inteiro (ignora filtros): marcas S liberadas para pedido, transferências e sobra parada na loja.
 - Cards começam recolhidos; quem abrir fica aberto (localStorage).
+
+## Layout "tabela + detalhe + abas" (aprovado 02/01/2027)
+
+Menu lateral do grupo (links absolutos), Visão geral (`renderTopoCompras`/`desenharGeral`: fila por
+marca ou por loja, detalhe ao clicar com botões de pedido) e abas que recebem os cards antigos
+(`montarAbas`). Card novo precisa entrar em `montarAbas`, senão fica fora das abas.
+A visão geral é retrato do grupo e não muda com os filtros. HTML se publica à mão (o pipeline só commita dados).
