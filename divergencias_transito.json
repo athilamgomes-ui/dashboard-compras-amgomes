@@ -254,6 +254,17 @@
   },
   {
    "loja": "L6",
+   "nf": "397",
+   "forn": "MISSBELEZA SANTAREM LTDA",
+   "qt": 8,
+   "data": "2026-12-31",
+   "marcas": {
+    "Belkit": 8
+   },
+   "sem_un": 0
+  },
+  {
+   "loja": "L6",
    "nf": "57107",
    "forn": "QUMORY DISTRIBUIDORA DE COSMETICOS",
    "qt": 558,
