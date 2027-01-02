@@ -168,3 +168,7 @@ sugestao      = max(0, estoque_alvo − estoque_total)
 - NFes pendentes contam em compras_mensais_rs (rateado por ValorBruto, mês = emissão).
 - Trânsito per-produto inclui itens das NFes pendentes; órfãos viram entradas novas com badge NOVO no drilldown.
 
+
+## Virada 2027 (02/01/2027)
+- Janela móvel de 12 meses em coleta_compras.mjs, build_dashboard.py, reconcilia_transito.py; colunas mensais seguem `periodo.compra_ini`.
+- `atualizar_compras.sh` publica só os dados: mudança de HTML/código precisa de commit e push à mão.
