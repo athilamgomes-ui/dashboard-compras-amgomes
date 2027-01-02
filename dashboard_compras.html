@@ -871,11 +871,18 @@ function render() {
   const meses = ['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
   const fmtRS = n => 'R$ ' + (n||0).toLocaleString('pt-BR', {minimumFractionDigits:2, maximumFractionDigits:2});
   const lojasFilt = filtroLoja === 'ALL' ? LOJAS_ATIVAS() : [filtroLoja];
+  // Janela móvel: colunas do mês inicial (periodo.compra_ini, dd/mm/aaaa) até o mês final.
+  const ini = ((DATA.periodo && DATA.periodo.compra_ini) || '').split('/').map(Number);
+  const fim = ((DATA.periodo && DATA.periodo.compra_fim) || '').split('/').map(Number);
+  const colunas = [];
+  for (let a = ini[2], mm = ini[1]; a && (a < fim[2] || (a === fim[2] && mm <= fim[1])); mm === 12 ? (a++, mm = 1) : mm++) {
+    colunas.push({mes: mm, rotulo: `${meses[mm-1]}/${String(a).slice(2)}`});
+  }
   let m = `<table>
     <thead><tr>
       <th>Marca</th>
-      ${meses.map(x => `<th>${x}</th>`).join('')}
-      <th>Total ${(DATA.periodo && DATA.periodo.ano) || ''}</th>
+      ${colunas.map(c => `<th>${c.rotulo}</th>`).join('')}
+      <th>Total</th>
     </tr></thead><tbody>`;
   const curvaOrder = {S: 0, A: 1, B: 2};
   const linhasMarca = [];
@@ -899,16 +906,16 @@ function render() {
   });
   linhasMarca.sort((a,b) => (curvaOrder[a.curva] - curvaOrder[b.curva]) || (b.totalMarca - a.totalMarca));
   if (linhasMarca.length === 0) {
-    m += `<tr><td colspan="${meses.length+2}" id="status-empty">Sem dados — aguarde próxima atualização da skill.</td></tr>`;
+    m += `<tr><td colspan="${colunas.length+2}" id="status-empty">Sem dados — aguarde próxima atualização da skill.</td></tr>`;
   } else {
     linhasMarca.forEach(({brand, curva}) => {
       // somar todas lojas filtradas por mês
       let totalLinha = 0;
-      const cells = meses.map((_, i) => {
+      const cells = colunas.map(c => {
         let v = 0;
         lojasFilt.forEach(lj => {
           const mensal = (brand.compras_mensais_rs && brand.compras_mensais_rs[lj]) || {};
-          v += mensal[i+1] || 0;
+          v += mensal[c.mes] || 0;
         });
         totalLinha += v;
         return fmtRS(v);

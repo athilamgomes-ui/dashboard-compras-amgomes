@@ -61,6 +61,8 @@ def fornecedor_sem_marca_ok(nome):
 HOJE = datetime.now()
 ANO = HOJE.year
 MES = HOJE.month
+# Janela MÓVEL de 12 meses (mês corrente + 11 anteriores) — ver coleta_compras.mjs (virada 2027).
+INI_JANELA = datetime(ANO - (1 if MES < 12 else 0), MES % 12 + 1, 1)
 # ⚠️ 25/12/2026: a lista de lojas e o de-para de empresa saem do `_lojas_meta` do
 # curva_marcas.json — NÃO escrever loja fixa aqui. Antes estavam cravados em 5 arquivos e a L6
 # (MissBeleza Express, emp 12, inaugurada 16/11) ficou de fora por semanas: as compras dela não
@@ -176,9 +178,9 @@ for mk in marcas_out:
 
 # ============ ETAPA 3.5: Notas lançadas → compras_mensais_rs ============
 notas = raw['notas']
-# Filtrar para ano corrente apenas
-notas = [n for n in notas if n.get('ano') == ANO]
-print(f"Etapa 3.5: {len(notas)} notas no ano {ANO}", file=sys.stderr)
+# Só a janela móvel de 12 meses
+notas = [n for n in notas if (n.get('ano') or 0, n.get('mes') or 0) >= (INI_JANELA.year, INI_JANELA.month)]
+print(f"Etapa 3.5: {len(notas)} notas desde {INI_JANELA:%m/%Y}", file=sys.stderr)
 
 # Para cada nota, identificar marca por código de cada item
 # e somar valor total da nota (rateado se multi-marca)
@@ -412,7 +414,7 @@ for emp_s, data in pendentes_by_emp.items():
             dt = datetime.fromisoformat(de.replace('Z','+00:00'))
         except:
             continue
-        if dt.year != ANO: continue
+        if (dt.year, dt.month) < (INI_JANELA.year, INI_JANELA.month): continue
         if not keep_nfe(n): continue
         kept.append(n)
         all_pendentes.append((loja, n))
@@ -859,7 +861,7 @@ saida = {
     'periodo': {
         'venda_ini': (HOJE - timedelta(days=60)).strftime('%d/%m/%Y'),
         'venda_fim': HOJE.strftime('%d/%m/%Y'),
-        'compra_ini': f'01/01/{ANO}',
+        'compra_ini': INI_JANELA.strftime('%d/%m/%Y'),
         'compra_fim': HOJE.strftime('%d/%m/%Y'),
         'ano': ANO
     },

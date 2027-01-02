@@ -24,7 +24,8 @@ raw = json.load(open(_p('compras_raw.json')))
 dados = json.load(open(_p('dados.json')))
 forn_marcas = json.load(open(_p('fornecedor_marcas.json')))
 curva = json.load(open(_p('curva_marcas.json')))
-ANO = datetime.now().year
+_H = datetime.now()
+INI_JANELA = (_H.year - (1 if _H.month < 12 else 0), _H.month % 12 + 1)  # 12 meses móveis
 # lojas e de-para vêm do curva_marcas.json (ver nota em build_dashboard.py)
 LOJAS = [l for l in curva if not l.startswith('_')]
 EMP_TO_LOJA = {int(v['empresa_id']): l for l, v in curva.get('_lojas_meta', {}).items() if l in LOJAS}
@@ -101,7 +102,7 @@ for emp_s, blk in raw['pendentes'].items():
         if not de: continue
         try: dt = datetime.fromisoformat(de.replace('Z','+00:00'))
         except: continue
-        if dt.year != ANO or not keep_nfe(nfe): continue
+        if (dt.year, dt.month) < INI_JANELA or not keep_nfe(nfe): continue
         nome = nfe.get('DadosEmitente',{}).get('Nome') or ''
         if is_ignorado(nome, nfe.get('DadosEmitente',{}).get('Documento','')): continue
         num = str(nfe.get('NumeroNFe') or nfe.get('Numero') or '').lstrip('0')
