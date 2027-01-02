@@ -50,7 +50,7 @@ if ! python3 - <<'PY'
 import json,sys
 raw=json.load(open('/Users/elkgomes/Desktop/claude/compras/compras_raw.json'))
 s=raw.get('saldos',{})
-ok=all(s.get(l) for l in ('L1','L3','L4','L5'))
+ok=all(s.get(l) for l in ('L1','L3','L4','L5','L6'))
 prod=sum(len(b['prods']) for l in s.values() for b in l.values())
 print(f"sanity: produtos={prod} lojas_ok={ok}")
 sys.exit(0 if ok and prod>1000 else 1)
@@ -73,7 +73,8 @@ python3 reconcilia_transito.py || echo "WARN: reconcilia_transito.py falhou (nã
 echo "=== [5/5] git push ==="
 git add dados.json dados.js divergencias_transito.json
 git -c user.email="athilamgomes-ui@users.noreply.github.com" -c user.name="athilamgomes-ui" \
-  commit -m "atualização $TS (Playwright headless)" && git push origin main || echo "WARN: git push falhou"
+  commit -q -m "atualização $TS (Playwright headless)" || echo "sem mudanças a commitar"
+git push origin main || { git pull -q --rebase --autostash origin main && git push origin main; } || { echo "ERRO: git push falhou — painel NÃO publicado"; exit 20; }
 
 echo "=== OK ($TS) ==="
 exit 0

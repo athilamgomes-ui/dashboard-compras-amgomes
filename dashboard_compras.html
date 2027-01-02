@@ -191,7 +191,7 @@
       <select id="filtro-loja">
         <option value="ALL">Todas</option>
         <option value="L1">L1 — Casa Altamira</option>
-        <option value="L3">L3 — Casa Itaituba</option>
+        <option value="L3">L3 — MissBeleza Itaituba</option>
         <option value="L4">L4 — MissBeleza Altamira</option>
         <option value="L5">L5 — MissBeleza Santarém</option>
         <option value="L6">L6 — MissBeleza Express (Santarém)</option>
@@ -383,7 +383,7 @@ let TRANSF_ULTIMA = []; // sugestões da última renderização, p/ exportação
 const LOJAS_ATIVAS = () => Object.keys((DATA && DATA.curva) || {}).filter(k => !k.startsWith('_'));
 const NOMES_LOJA = {
   L1: 'Casa da Beleza Altamira',
-  L3: 'Casa da Beleza Itaituba',
+  L3: 'MissBeleza Itaituba',
   L4: 'MissBeleza Altamira',
   L5: 'MissBeleza Santarém',
   L6: 'MissBeleza Express'
@@ -1275,7 +1275,7 @@ function exportTransfPDF() {
   const porPar = {};
   TRANSF_ULTIMA.forEach(s => { (porPar[s.origem+' → '+s.destino] = porPar[s.origem+' → '+s.destino] || []).push(s); });
   const dt = new Date().toLocaleString('pt-BR');
-  const NOMES = {L1:'Casa da Beleza Altamira',L3:'Casa da Beleza Itaituba',L4:'MissBeleza Altamira',L5:'MissBeleza Santarém',L6:'MissBeleza Express'};
+  const NOMES = {L1:'Casa da Beleza Altamira',L3:'MissBeleza Itaituba',L4:'MissBeleza Altamira',L5:'MissBeleza Santarém',L6:'MissBeleza Express'};
 
   let html = `<!doctype html><html><head><meta charset="utf-8"><title>Transferências entre lojas</title>
   <style>
